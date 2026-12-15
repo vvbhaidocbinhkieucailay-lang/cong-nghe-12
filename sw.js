@@ -1,6 +1,6 @@
 const BASE = self.registration.scope;
 const PREFIX = 'cong-nghe-12-';
-const CACHE = `${PREFIX}v2`;
+const CACHE = `${PREFIX}v4`;
 
 const url = (path) => new URL(path, BASE).href;
 
@@ -17,7 +17,6 @@ self.addEventListener('install', (event) => {
     caches
       .open(CACHE)
       .then((cache) => cache.addAll(STATIC_ASSETS))
-      .catch(() => undefined)
       .then(() => self.skipWaiting())
   );
 });
@@ -41,7 +40,10 @@ async function networkFirst(request, fallback) {
   const cache = await caches.open(CACHE);
 
   try {
-    const response = await fetch(request);
+    const response = await fetch(
+      request,
+      request.mode === 'navigate' ? { cache: 'no-cache' } : undefined
+    );
     if (response.ok) {
       await cache.put(request, response.clone()).catch(() => undefined);
     }
