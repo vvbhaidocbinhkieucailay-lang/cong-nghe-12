@@ -1,0 +1,20 @@
+{
+  "name": "CÔNG NGHỆ THPT – Hệ thống ôn luyện và thi thử",
+  "short_name": "Công nghệ THPT",
+  "description": "Hệ thống ôn luyện và thi thử tốt nghiệp THPT môn Công nghệ theo đề thi thực tế.",
+  "start_url": "./",
+  "scope": "./",
+  "id": "./",
+  "display": "standalone",
+  "background_color": "#F3F8F7",
+  "theme_color": "#0D9488",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "./assets/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

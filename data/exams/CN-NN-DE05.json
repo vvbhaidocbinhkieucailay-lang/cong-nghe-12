@@ -1,0 +1,947 @@
+{
+  "schemaVersion": 1,
+  "examId": "CN-NN-DE05",
+  "originalExamCode": "DE-05",
+  "title": "Đề ôn luyện số 5",
+  "subtitle": "Phần Hai – Đề ôn luyện",
+  "subject": "Công nghệ Nông nghiệp (Lâm nghiệp – Thủy sản)",
+  "category": "Đề ôn luyện",
+  "sourceFile": "DETHICNLNTS12_2025.pdf",
+  "sourceBookPages": "84–89",
+  "sourcePdfPages": "12L–14R",
+  "answerSourcePages": "115 (PDF 27R)",
+  "durationMinutes": 50,
+  "durationNote": "Áp dụng 50 phút theo chuẩn Kỳ thi Tốt nghiệp THPT 2025 môn Công nghệ (tài liệu gốc không in số phút trên đầu đề).",
+  "totalScore": 10,
+  "answerKeyStatus": "complete",
+  "hasOfficialExplanation": false,
+  "version": 1,
+  "sections": [
+    {
+      "sectionId": "P1",
+      "title": "Phần I. Trắc nghiệm nhiều phương án lựa chọn",
+      "instruction": "Mỗi câu chọn một phương án đúng.",
+      "questionType": "multiple_choice",
+      "scorePerQuestion": 0.25,
+      "maxScore": 6
+    },
+    {
+      "sectionId": "P2",
+      "title": "Phần II. Trắc nghiệm Đúng/Sai",
+      "instruction": "Trong mỗi ý a), b), c), d) ở mỗi câu, chọn đúng hoặc sai.",
+      "questionType": "true_false",
+      "scoringMethod": "progressive",
+      "progressivePoints": [
+        0,
+        0.1,
+        0.25,
+        0.5,
+        1
+      ],
+      "maxScore": 4
+    }
+  ],
+  "questions": [
+    {
+      "questionId": "CN-NN-DE05-P1-C01",
+      "originalNumber": 1,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Nhóm vật nuôi nào sau đây được phân loại dựa vào mục đích sử dụng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vật nuôi lấy thịt, vật nuôi lấy trứng."
+        },
+        {
+          "id": "B",
+          "text": "Gia súc, gia cầm."
+        },
+        {
+          "id": "C",
+          "text": "Vật nuôi lấy thịt, vật nuôi đẻ con."
+        },
+        {
+          "id": "D",
+          "text": "Vật nuôi bản địa, vật nuôi ngoại nhập (nhập nội)."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "84 (PDF 12L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE05-P1-C02",
+      "originalNumber": 2,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Phân hữu cơ cần được xử lí như thế nào trước khi bón cho cây trồng để hạn chế ô nhiễm môi trường đồng thời giúp phân chóng hoai mục, cây trồng hấp thu tốt hơn.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ngâm nước."
+        },
+        {
+          "id": "B",
+          "text": "Ủ phân."
+        },
+        {
+          "id": "C",
+          "text": "Phơi khô."
+        },
+        {
+          "id": "D",
+          "text": "Không cần xử lí, bón trực tiếp."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "84 (PDF 12L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE05-P1-C03",
+      "originalNumber": 3,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Có thể phân loại vật nuôi dựa vào những tiêu chí nào?\n(1) Nguồn gốc vật nuôi.\n(2) Đặc tính sinh học.\n(3) Mục đích sử dụng.\n(4) Môi trường sống.",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1), (2), (3)."
+        },
+        {
+          "id": "B",
+          "text": "(1), (2), (4)."
+        },
+        {
+          "id": "C",
+          "text": "(1), (3), (4)."
+        },
+        {
+          "id": "D",
+          "text": "(2), (3), (4)."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "84 (PDF 12L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE05-P1-C04",
+      "originalNumber": 4,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Phương pháp lai giống nào có tác dụng cải tạo một giống khi không đáp ứng được yêu cầu của sản xuất?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lai kinh tế."
+        },
+        {
+          "id": "B",
+          "text": "Lai cải tạo."
+        },
+        {
+          "id": "C",
+          "text": "Lai xa."
+        },
+        {
+          "id": "D",
+          "text": "Lai luân chuyển."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "85 (PDF 12R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE05-P1-C05",
+      "originalNumber": 5,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Những phát biểu nào dưới đây về bệnh và vai trò của phòng, trị bệnh cho vật nuôi là đúng?\n(1) Bệnh là trạng thái không bình thường của vật nuôi.\n(2) Bệnh do nguyên nhân bên ngoài gây ra nên các biện pháp phòng bệnh không có hiệu quả.\n(3) Bệnh ảnh hưởng đến sự sinh trưởng, phát triển của vật nuôi, có thể gây chết.\n(4) Phòng và trị bệnh cho vật nuôi góp phần bảo vệ sức khoẻ con người.",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1), (2), (3)."
+        },
+        {
+          "id": "B",
+          "text": "(1), (2), (4)."
+        },
+        {
+          "id": "C",
+          "text": "(2), (3), (4)."
+        },
+        {
+          "id": "D",
+          "text": "(1), (3), (4)."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "85 (PDF 12R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE05-P1-C06",
+      "originalNumber": 6,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Trong bảo quản thức ăn chăn nuôi, người ta không sử dụng biện pháp nào dưới đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sử dụng chất bảo quản có nguồn gốc sinh học như một số enzyme hỗ trợ quá trình lên men."
+        },
+        {
+          "id": "B",
+          "text": "Bảo quản trong kho silo với số lượng thức ăn lớn, ngăn chặn được sự phá hoại của động vật có hại."
+        },
+        {
+          "id": "C",
+          "text": "Bảo quản trong kho lạnh nhằm ức chế hoạt động của vi sinh vật phân giải chất hữu cơ."
+        },
+        {
+          "id": "D",
+          "text": "Bảo quản bằng phương pháp làm khô."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "85 (PDF 12R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE05-P1-C07",
+      "originalNumber": 7,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Phân bón vi sinh cố định đạm là loại phân bón có đặc điểm nào sau đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chứa một hay nhiều chủng vi sinh vật cố định nitrogen phân tử."
+        },
+        {
+          "id": "B",
+          "text": "Chứa thành phần dinh dưỡng chủ yếu là nitrogen."
+        },
+        {
+          "id": "C",
+          "text": "Chứa một hay nhiều giống vi sinh vật chuyển hoá lân."
+        },
+        {
+          "id": "D",
+          "text": "Chứa một hay nhiều giống vi sinh vật có khả năng phân giải chất hữu cơ."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "85 (PDF 12R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE05-P1-C08",
+      "originalNumber": 8,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Phương pháp nhân giống nào có hệ số nhân giống cao, không phụ thuộc mùa vụ, cây đồng nhất di truyền và sạch bệnh?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương pháp giâm cành."
+        },
+        {
+          "id": "B",
+          "text": "Phương pháp nuôi cấy mô tế bào."
+        },
+        {
+          "id": "C",
+          "text": "Phương pháp chiết cành."
+        },
+        {
+          "id": "D",
+          "text": "Phương pháp ghép cành."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "85 (PDF 12R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE05-P1-C09",
+      "originalNumber": 9,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Tiêu chí nào sau đây không dùng để phân loại thuỷ sản?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Theo nguồn gốc."
+        },
+        {
+          "id": "B",
+          "text": "Theo đặc tính sinh học."
+        },
+        {
+          "id": "C",
+          "text": "Theo tính ăn."
+        },
+        {
+          "id": "D",
+          "text": "Theo địa phương."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "86 (PDF 13L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE05-P1-C10",
+      "originalNumber": 10,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Phát biểu nào sau đây đúng khi nói về sinh vật phù du?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sinh vật phù du cạnh tranh oxygen hoà tan với động vật thuỷ sản, cần diệt trừ."
+        },
+        {
+          "id": "B",
+          "text": "Là nguồn thức ăn chính cho các loài thuỷ sản tự nhiên."
+        },
+        {
+          "id": "C",
+          "text": "Sinh ra các chất độc gây hại cho động vật thuỷ sản."
+        },
+        {
+          "id": "D",
+          "text": "Là những sinh vật đáy."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "86 (PDF 13L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE05-P1-C11",
+      "originalNumber": 11,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Biện pháp nào sau đây không phù hợp khi xử lí môi trường nước bị thiếu oxygen hoà tan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dùng hệ thống quạt nước."
+        },
+        {
+          "id": "B",
+          "text": "Quản lí mật độ tảo ở mức phù hợp, sử dụng hoá chất diệt tảo nếu mật độ tảo quá cao."
+        },
+        {
+          "id": "C",
+          "text": "Sử dụng hệ thống nâng nhiệt."
+        },
+        {
+          "id": "D",
+          "text": "Dùng máy sục khí."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "86 (PDF 13L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE05-P1-C12",
+      "originalNumber": 12,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Trồng rừng bằng cây con có ưu điểm gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chi phí ban đầu thấp."
+        },
+        {
+          "id": "B",
+          "text": "Hệ rễ đã phát triển nên ít bị tổn thương, sức sống của cây con đồng đều."
+        },
+        {
+          "id": "C",
+          "text": "Cây con có sức đề kháng tốt nên tỉ lệ sống cao."
+        },
+        {
+          "id": "D",
+          "text": "Cây đã ra rễ nên không cần chăm sóc giai đoạn đầu."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "86 (PDF 13L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE05-P1-C13",
+      "originalNumber": 13,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Tôm sinh sản bằng hình thức nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đẻ trứng và thụ tinh ngoài."
+        },
+        {
+          "id": "B",
+          "text": "Giao vĩ và thụ tinh ngoài."
+        },
+        {
+          "id": "C",
+          "text": "Giao vĩ và đẻ con."
+        },
+        {
+          "id": "D",
+          "text": "Giao vĩ và đẻ trứng."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "86 (PDF 13L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE05-P1-C14",
+      "originalNumber": 14,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Thành phần chung của các loại thức ăn thuỷ sản là",
+      "options": [
+        {
+          "id": "A",
+          "text": "nước và chất khô."
+        },
+        {
+          "id": "B",
+          "text": "nước và chất hữu cơ."
+        },
+        {
+          "id": "C",
+          "text": "nước và các loại vitamin."
+        },
+        {
+          "id": "D",
+          "text": "chất hữu cơ và chất vô cơ."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "86 (PDF 13L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE05-P1-C15",
+      "originalNumber": 15,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Một hộ dân dự định nuôi một loài thuỷ sản để tận dụng nguồn cỏ voi và thân lá ngô có sẵn trong vườn nhà. Loài thuỷ sản nào sau đây phù hợp với nhu cầu của hộ dân này?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cá trắm cỏ."
+        },
+        {
+          "id": "B",
+          "text": "Ba ba."
+        },
+        {
+          "id": "C",
+          "text": "Cá chép."
+        },
+        {
+          "id": "D",
+          "text": "Cá rô phi."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "86 (PDF 13L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE05-P1-C16",
+      "originalNumber": 16,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Bệnh hoại tử thần kinh do Betanodavirus gây ra, phát biểu nào sau đây đúng khi nói về bệnh hoại tử thần kinh?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bệnh ít gây nguy hiểm đối với thuỷ sản."
+        },
+        {
+          "id": "B",
+          "text": "Để trị bệnh khi cá mắc bệnh, cho cá ăn thức ăn chứa kháng sinh."
+        },
+        {
+          "id": "C",
+          "text": "Có thể phòng bệnh cho cá bằng sử dụng vaccine và các chất tăng sức đề kháng cho cá."
+        },
+        {
+          "id": "D",
+          "text": "Bệnh không có biểu hiện đặc trưng, chỉ giải phẫu mới thấy bệnh tích."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "87 (PDF 13R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE05-P1-C17",
+      "originalNumber": 17,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Biểu hiện thường thấy khi thuỷ sản bị bệnh là",
+      "options": [
+        {
+          "id": "A",
+          "text": "ăn nhiều nhưng chậm lớn."
+        },
+        {
+          "id": "B",
+          "text": "nổi đầu vào sáng sớm."
+        },
+        {
+          "id": "C",
+          "text": "giảm ăn hoặc bỏ ăn, bơi lờ đờ hoặc bơi hỗn loạn."
+        },
+        {
+          "id": "D",
+          "text": "lớn nhanh, xuất hiện các tổn thương trên cơ thể."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "87 (PDF 13R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE05-P1-C18",
+      "originalNumber": 18,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Phát biểu nào sau đây không đúng khi nói về vai trò của phòng, trị bệnh thuỷ sản?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tăng năng suất và sản lượng nuôi thuỷ sản."
+        },
+        {
+          "id": "B",
+          "text": "Giảm thiểu thiệt hại trong quá trình nuôi."
+        },
+        {
+          "id": "C",
+          "text": "Tăng hiệu quả sử dụng thức ăn."
+        },
+        {
+          "id": "D",
+          "text": "Góp phần phát triển nuôi trồng thuỷ sản bền vững."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "87 (PDF 13R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE05-P1-C19",
+      "originalNumber": 19,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Trong kĩ thuật trồng rừng bằng gieo hạt, việc xử lí hạt giống trước khi gieo có tác dụng nào sau đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tăng khả năng nảy mầm của hạt giống."
+        },
+        {
+          "id": "B",
+          "text": "Tăng sức đề kháng của cây con mọc lên từ hạt."
+        },
+        {
+          "id": "C",
+          "text": "Thúc đẩy quá trình sinh trưởng của cây mọc lên từ hạt."
+        },
+        {
+          "id": "D",
+          "text": "Tăng khả năng phòng chống sâu, bệnh hại của cây con mọc lên từ hạt."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "87 (PDF 13R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE05-P1-C20",
+      "originalNumber": 20,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Phát biểu nào sau đây đúng khi nói về nhiệm vụ của người dân trong công tác bảo vệ tài nguyên rừng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phòng trừ sinh vật gây hại rừng theo đúng quy định."
+        },
+        {
+          "id": "B",
+          "text": "Thông báo kịp thời cho cơ quan có thẩm quyền hoặc chủ rừng khi cháy rừng."
+        },
+        {
+          "id": "C",
+          "text": "Tổ chức thực hiện công tác tuyên truyền, giáo dục pháp luật về bảo vệ và phát triển rừng."
+        },
+        {
+          "id": "D",
+          "text": "Kiểm tra, thanh tra việc chấp hành pháp luật về bảo vệ và phát triển rừng trên địa bàn."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "87 (PDF 13R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE05-P1-C21",
+      "originalNumber": 21,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Giai đoạn gần thành thục của cây rừng thường là",
+      "options": [
+        {
+          "id": "A",
+          "text": "giai đoạn cây chuẩn bị ra hoa lần thứ nhất."
+        },
+        {
+          "id": "B",
+          "text": "giai đoạn từ 3 đến 5 năm kể từ khi cây ra hoa lần thứ nhất."
+        },
+        {
+          "id": "C",
+          "text": "giai đoạn cây ngừng sinh trưởng."
+        },
+        {
+          "id": "D",
+          "text": "giai đoạn từ 5 đến 10 năm kể từ khi cây ra hoa lần thứ nhất."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "88 (PDF 14L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE05-P1-C22",
+      "originalNumber": 22,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Đa số các loài cây rừng lấy gỗ, giai đoạn thành thục là",
+      "options": [
+        {
+          "id": "A",
+          "text": "giai đoạn trước khi cây ra hoa lần thứ nhất."
+        },
+        {
+          "id": "B",
+          "text": "giai đoạn từ 3 đến 5 năm kể từ khi cây ra hoa lần thứ nhất."
+        },
+        {
+          "id": "C",
+          "text": "giai đoạn từ 5 đến 10 năm kể từ khi cây ra hoa lần thứ nhất."
+        },
+        {
+          "id": "D",
+          "text": "giai đoạn cây ngừng sinh trưởng."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "88 (PDF 14L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE05-P1-C23",
+      "originalNumber": 23,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Trong các hoạt động dưới đây, những hoạt động nào là hoạt động lâm nghiệp cơ bản?\n(1) Quản lí rừng.\n(2) Bảo vệ rừng.\n(3) Phát triển rừng.\n(4) Sử dụng rừng.\n(5) Chế biến và thương mại lâm sản.\n(6) Chặt bỏ cây rừng lấy đất trống phục vụ chăn nuôi.",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1), (2) (3), (4), (5)."
+        },
+        {
+          "id": "B",
+          "text": "(2), (3), (4), (6)."
+        },
+        {
+          "id": "C",
+          "text": "(1), (3), (4), (5)."
+        },
+        {
+          "id": "D",
+          "text": "(1), (2) (3), (4), (6)."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "88 (PDF 14L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE05-P1-C24",
+      "originalNumber": 24,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Hoạt động nào sau đây không phải là hoạt động phát triển rừng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xây dựng hạ tầng nhằm bảo vệ và phát triển rừng."
+        },
+        {
+          "id": "B",
+          "text": "Phòng và chữa cháy rừng."
+        },
+        {
+          "id": "C",
+          "text": "Phát triển giống cây lâm nghiệp."
+        },
+        {
+          "id": "D",
+          "text": "Trồng cấy thực vật rừng, gây nuôi phát triển động vật rừng."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "88 (PDF 14L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE05-P2-C01",
+      "originalNumber": 1,
+      "sectionId": "P2",
+      "type": "true_false",
+      "content": "Ở một số khu rừng, người dân khai thác mật ong bằng cách đốt lửa. Có một số nhận định sau:",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Mật ong là một sản phẩm của lâm nghiệp."
+        },
+        {
+          "id": "b",
+          "text": "Hình thức khai thác mật ong nêu trên có thể là nguyên nhân gây cháy rừng."
+        },
+        {
+          "id": "c",
+          "text": "Hoạt động khai thác mật ong thuộc hoạt động bảo vệ rừng."
+        },
+        {
+          "id": "d",
+          "text": "Mật ong là tài nguyên rừng, người dân có thể khai thác nhưng cần thực hiện biện pháp khai thác không làm ảnh hưởng đến đàn ong và tài nguyên khác trong rừng."
+        }
+      ],
+      "correctAnswer": {
+        "a": true,
+        "b": true,
+        "c": false,
+        "d": true
+      },
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 1,
+      "sourcePage": "88–89 (PDF 14L–14R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE05-P2-C02",
+      "originalNumber": 2,
+      "sectionId": "P2",
+      "type": "true_false",
+      "content": "Chủ hộ nuôi tôm phát hiện tôm trong ao có các triệu chứng bỏ ăn, bơi lờ đờ, nổi lên tầng mặt và dạt vào bờ, nhiều con xuất hiện các đốm trắng đục trên giáp đầu ngực.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Tôm trong ao mắc bệnh đốm trắng."
+        },
+        {
+          "id": "b",
+          "text": "Độ mặn trong ao cao quá mức cho phép, để khắc phục tình trạng trên chỉ cần tháo bớt nước và bổ sung nước ngọt."
+        },
+        {
+          "id": "c",
+          "text": "Vớt toàn bộ tôm trong ao, áp dụng biện pháp tiêu huỷ tôm chết, khử trùng nước ao nuôi đúng quy định trước khi xả ra môi trường."
+        },
+        {
+          "id": "d",
+          "text": "Trộn beta glucan, polyphenol vào thức ăn của tôm để trị bệnh cho tôm và phòng bệnh cho tôm khoẻ."
+        }
+      ],
+      "correctAnswer": {
+        "a": true,
+        "b": false,
+        "c": true,
+        "d": false
+      },
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 1,
+      "sourcePage": "89 (PDF 14R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE05-P2-C03",
+      "originalNumber": 3,
+      "sectionId": "P2",
+      "type": "true_false",
+      "content": "Quan sát cá tra trong ao nuôi thấy cá có các biểu hiện sau: kém ăn, bỏ ăn, gầy yếu, bụng chướng to. Giải phẫu các cơ quan nội tạng thấy gan, lách, thận bị hoại tử xuất hiện nhiều đốm trắng đục nhỏ, cá trong ao chết khoảng 60%.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Các biểu hiện cho thấy cá bị bệnh gan, thận mủ ở giai đoạn nặng."
+        },
+        {
+          "id": "b",
+          "text": "Bệnh do vi khuẩn Edwardsiella ictaluri gây ra nên chưa có thuốc đặc trị."
+        },
+        {
+          "id": "c",
+          "text": "Trước khi nuôi lứa mới, cần thu toàn bộ cá trong ao, tiến hành sát khuẩn, khử trùng ao và nguồn nước."
+        },
+        {
+          "id": "d",
+          "text": "Người nuôi cần bổ sung chế phẩm vi sinh, vitamin vào thức ăn để trị bệnh cho cá."
+        }
+      ],
+      "correctAnswer": {
+        "a": true,
+        "b": false,
+        "c": true,
+        "d": false
+      },
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 1,
+      "sourcePage": "89 (PDF 14R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE05-P2-C04",
+      "originalNumber": 4,
+      "sectionId": "P2",
+      "type": "true_false",
+      "content": "Khi tìm hiểu về bệnh hoại tử thần kinh ở cá biển (VNN), một chủ cơ sở nuôi cá mú thu thập thông tin và đã ghi chép những nội dung sau:",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Bệnh chỉ xảy ra từ tháng 5 đến tháng 10, đặc biệt khi mưa nhiều. Nhiệt độ thích hợp cho sự phát triển của bệnh là 25 °C đến 30 °C, tỉ lệ chết lên đến 100%."
+        },
+        {
+          "id": "b",
+          "text": "Giai đoạn cấp tính thường xuất hiện tại các trại ương giống ấu trùng (từ 10 ngày tuổi đến 25 ngày tuổi). Đối với cá lớn hầu như bệnh không ảnh hưởng."
+        },
+        {
+          "id": "c",
+          "text": "Khi bị bệnh cá có dấu hiệu không bình thường: cá bỏ ăn, cá chết rải rác, bơi lội mạnh không định hướng, đầu lao xuống dưới."
+        },
+        {
+          "id": "d",
+          "text": "Virus gây bệnh theo chiều dọc (từ mẹ sang con) và cả chiều ngang như qua dòng nước, lây truyền từ cá thể bị bệnh sang cá thể khoẻ mạnh trong cùng một ao nuôi, từ các dụng cụ vận chuyển cá và các sản phẩm từ cá bị nhiễm virus từ nơi này đến nơi khác."
+        }
+      ],
+      "correctAnswer": {
+        "a": false,
+        "b": false,
+        "c": true,
+        "d": true
+      },
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 1,
+      "sourcePage": "89 (PDF 14R)",
+      "verificationStatus": "verified"
+    }
+  ],
+  "scoringRules": {
+    "roundingDecimals": 2,
+    "trueFalseMethod": "progressive",
+    "progressivePoints": [
+      0,
+      0.1,
+      0.25,
+      0.5,
+      1
+    ],
+    "linearPointPerStatement": 0.25,
+    "multipleChoiceDefaultScore": 0.25
+  }
+}

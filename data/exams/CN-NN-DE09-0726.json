@@ -1,0 +1,1037 @@
+{
+  "schemaVersion": 1,
+  "examId": "CN-NN-DE09-0726",
+  "originalExamCode": "0726",
+  "title": "Đề số 9 – Đề thi Tốt nghiệp THPT năm 2025",
+  "subtitle": "Môn: Công nghệ Nông nghiệp • Mã đề: 0726",
+  "subject": "Công nghệ Nông nghiệp (Lâm nghiệp – Thủy sản)",
+  "category": "Đề thi chính thức 2025",
+  "sourceFile": "DETHICNLNTS12_2025.pdf",
+  "sourceBookPages": "106–110",
+  "sourcePdfPages": "23L–25L",
+  "answerSourcePages": "116 (PDF 28L)",
+  "durationMinutes": 50,
+  "durationNote": "Thời gian làm bài chuẩn 50 phút theo Quy chế thi Tốt nghiệp THPT năm 2025.",
+  "totalScore": 10,
+  "answerKeyStatus": "complete",
+  "hasOfficialExplanation": false,
+  "version": 1,
+  "sections": [
+    {
+      "sectionId": "P1",
+      "title": "Phần I. Trắc nghiệm nhiều phương án lựa chọn",
+      "instruction": "Thí sinh trả lời từ câu 1 đến câu 24. Mỗi câu hỏi chỉ chọn một phương án đúng.",
+      "questionType": "multiple_choice",
+      "scorePerQuestion": 0.25,
+      "maxScore": 6
+    },
+    {
+      "sectionId": "P2",
+      "title": "Phần II. Trắc nghiệm Đúng/Sai",
+      "instruction": "Thí sinh trả lời từ câu 1 đến câu 4. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.",
+      "questionType": "true_false",
+      "scoringMethod": "progressive",
+      "progressivePoints": [
+        0,
+        0.1,
+        0.25,
+        0.5,
+        1
+      ],
+      "maxScore": 4
+    }
+  ],
+  "questions": [
+    {
+      "questionId": "CN-NN-DE09-P1-C01",
+      "originalNumber": 1,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Loại phân bón nào sau đây có nguồn gốc từ chất thải của vật nuôi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phân lân."
+        },
+        {
+          "id": "B",
+          "text": "Phân kali."
+        },
+        {
+          "id": "C",
+          "text": "Phân đạm."
+        },
+        {
+          "id": "D",
+          "text": "Phân chuồng."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "106 (PDF 23L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE09-P1-C02",
+      "originalNumber": 2,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Cây trồng nào sau đây không được trồng trong hệ thống thuỷ canh?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cây rau cải."
+        },
+        {
+          "id": "B",
+          "text": "Cây cao su."
+        },
+        {
+          "id": "C",
+          "text": "Cây cà chua."
+        },
+        {
+          "id": "D",
+          "text": "Cây rau muống."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "106 (PDF 23L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE09-P1-C03",
+      "originalNumber": 3,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Sản phẩm nào sau đây được chế biến từ thuỷ sản?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nước ngọt."
+        },
+        {
+          "id": "B",
+          "text": "Mật ong."
+        },
+        {
+          "id": "C",
+          "text": "Tôm chua."
+        },
+        {
+          "id": "D",
+          "text": "Tương ớt."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "106 (PDF 23L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE09-P1-C04",
+      "originalNumber": 4,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Cho các phát biểu sau đây:\n(a) Trồng cây xanh trong khuôn viên các nhà máy, đô thị.\n(b) Sử dụng flycam kiểm tra, giám sát nguy cơ cháy rừng.\n(c) Tuyên truyền, giáo dục ý thức bảo vệ rừng cho người dân.\n(d) Trồng cây ăn quả trên diện tích đất rừng tự nhiên.\nSố phát biểu đúng về bảo vệ tài nguyên rừng là:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1."
+        },
+        {
+          "id": "B",
+          "text": "3."
+        },
+        {
+          "id": "C",
+          "text": "2."
+        },
+        {
+          "id": "D",
+          "text": "4."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "106 (PDF 23L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE09-P1-C05",
+      "originalNumber": 5,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Cho các phát biểu sau đây:\n(a) Chuồng nuôi không có hệ thống xử lí chất thải.\n(b) Thức ăn thừa và chất thải của vật nuôi xử lí không đúng quy định.\n(c) Xác vật nuôi không được thu gom và xử lí đúng quy định.\n(d) Chất thải chăn nuôi được xử lí bằng công nghệ biogas.\nSố phát biểu đúng về nguyên nhân gây ô nhiễm môi trường trong chăn nuôi là:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1."
+        },
+        {
+          "id": "B",
+          "text": "3."
+        },
+        {
+          "id": "C",
+          "text": "2."
+        },
+        {
+          "id": "D",
+          "text": "4."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "107 (PDF 23R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE09-P1-C06",
+      "originalNumber": 6,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Cho các phát biểu sau đây:\n(a) Khí sinh học được sử dụng để đun nấu.\n(b) Chất lắng đọng trong bể chứa làm phân bón cho cây trồng.\n(c) Nước thải từ bể chứa theo đường dẫn ra bên ngoài không chứa vi sinh vật.\n(d) Nước thải sau khi xử lí được sử dụng để tưới cho cây trồng.\nSố phát biểu đúng về sản phẩm của công nghệ biogas trong xử lí chất thải chăn nuôi là:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1."
+        },
+        {
+          "id": "B",
+          "text": "4."
+        },
+        {
+          "id": "C",
+          "text": "2."
+        },
+        {
+          "id": "D",
+          "text": "3."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "107 (PDF 23R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE09-P1-C07",
+      "originalNumber": 7,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Trong ao nuôi tôm thâm canh có hiện tượng nước ao bị đục, xuất hiện mùi hôi và khi kiểm tra thấy nồng độ NH₃ (ammonia) tăng cao. Nguyên nhân của hiện tượng này là do sử dụng:",
+      "options": [
+        {
+          "id": "A",
+          "text": "thức ăn công nghiệp dư thừa quá mức."
+        },
+        {
+          "id": "B",
+          "text": "vôi bột khử trùng nền đáy ao trước khi nuôi đúng quy định."
+        },
+        {
+          "id": "C",
+          "text": "quạt nước bề mặt công suất lớn trong ao nuôi."
+        },
+        {
+          "id": "D",
+          "text": "hoá chất khử trùng nước đúng quy định trước khi cấp vào ao nuôi."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "107 (PDF 23R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE09-P1-C08",
+      "originalNumber": 8,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Trong quá trình nuôi cá thương phẩm, khi phát hiện dịch bệnh lây lan, không nên thực hiện biện pháp nào sau đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bổ sung vitamin C vào thức ăn cho cá."
+        },
+        {
+          "id": "B",
+          "text": "Khử trùng nước ao nuôi bằng hoá chất thích hợp."
+        },
+        {
+          "id": "C",
+          "text": "Vớt bỏ cá chết và xử lí theo quy định."
+        },
+        {
+          "id": "D",
+          "text": "Tháo bớt nước ao nuôi chưa xử lí ra môi trường."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "107 (PDF 23R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE09-P1-C09",
+      "originalNumber": 9,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Công nghệ nào sau đây là công nghệ cao trong bảo quản sản phẩm chăn nuôi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chế biến xúc xích."
+        },
+        {
+          "id": "B",
+          "text": "Ướp muối truyền thống."
+        },
+        {
+          "id": "C",
+          "text": "Bảo quản đông lạnh."
+        },
+        {
+          "id": "D",
+          "text": "Chế biến sữa chua."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "107 (PDF 23R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE09-P1-C10",
+      "originalNumber": 10,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Trong chăn nuôi, để bảo vệ môi trường, biện pháp nào sau đây không phù hợp?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quét dọn sạch sẽ nền chuồng nuôi."
+        },
+        {
+          "id": "B",
+          "text": "Khử trùng chuồng nuôi đúng quy định."
+        },
+        {
+          "id": "C",
+          "text": "Khơi thông rãnh thoát nước quanh chuồng nuôi."
+        },
+        {
+          "id": "D",
+          "text": "Xả thải chất thải chăn nuôi chưa xử lí ra môi trường."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "107 (PDF 23R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE09-P1-C11",
+      "originalNumber": 11,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Phòng chống cháy rừng thuộc hoạt động lâm nghiệp cơ bản nào sau đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phát triển rừng."
+        },
+        {
+          "id": "B",
+          "text": "Chăm sóc rừng."
+        },
+        {
+          "id": "C",
+          "text": "Bảo vệ rừng."
+        },
+        {
+          "id": "D",
+          "text": "Chế biến lâm sản."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "108 (PDF 24L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE09-P1-C12",
+      "originalNumber": 12,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Cho các nhận định sau đây:\n(a) Phá rừng và đặt bẫy săn bắt trái phép các động vật rừng.\n(b) Trồng, chăm sóc và bảo vệ rừng đầu nguồn.\n(c) Mở rộng diện tích trồng cây công nghiệp trên đất rừng phòng hộ.\n(d) Khai thác trái phép gỗ và các sản phẩm khác từ rừng.\nSố nhận định đúng về nguyên nhân gây suy thoái tài nguyên rừng là:",
+      "options": [
+        {
+          "id": "A",
+          "text": "3."
+        },
+        {
+          "id": "B",
+          "text": "4."
+        },
+        {
+          "id": "C",
+          "text": "2."
+        },
+        {
+          "id": "D",
+          "text": "1."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "108 (PDF 24L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE09-P1-C13",
+      "originalNumber": 13,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Khi quan sát ao nuôi cá rô phi, thấy nước ao nuôi có màu xanh non chuối. Hiện tượng này do:",
+      "options": [
+        {
+          "id": "A",
+          "text": "nước trong ao nuôi có nhiều phù sa."
+        },
+        {
+          "id": "B",
+          "text": "nước trong ao nuôi bị nhiễm mặn."
+        },
+        {
+          "id": "C",
+          "text": "tảo silic trong ao nuôi phát triển mạnh."
+        },
+        {
+          "id": "D",
+          "text": "tảo lục trong ao nuôi phát triển mạnh."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "108 (PDF 24L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE09-P1-C14",
+      "originalNumber": 14,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Loại máy nào sau đây được sử dụng để làm đất trước khi trồng cây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Máy cấy."
+        },
+        {
+          "id": "B",
+          "text": "Máy gieo hạt."
+        },
+        {
+          "id": "C",
+          "text": "Máy cày."
+        },
+        {
+          "id": "D",
+          "text": "Máy gặt."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "108 (PDF 24L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE09-P1-C15",
+      "originalNumber": 15,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Đặc điểm nào sau đây không phù hợp với chuồng nuôi lợn thịt quy mô công nghiệp?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Có hệ thống xử lí chất thải chăn nuôi đúng quy định."
+        },
+        {
+          "id": "B",
+          "text": "Mái chuồng lợp bằng rơm rạ."
+        },
+        {
+          "id": "C",
+          "text": "Có hệ thống máng ăn, máng uống tự động."
+        },
+        {
+          "id": "D",
+          "text": "Nền chuồng có độ dốc vừa phải."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "108 (PDF 24L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE09-P1-C16",
+      "originalNumber": 16,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Đối với rừng keo giống, để thu được hạt giống có năng suất cao nhất và chất lượng tốt nên thu hoạch hạt vào giai đoạn cây có đặc điểm nào sau đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cây ngừng sinh trưởng."
+        },
+        {
+          "id": "B",
+          "text": "Cây bắt đầu ra hoa lần đầu."
+        },
+        {
+          "id": "C",
+          "text": "Cây có tán chưa hoàn chỉnh."
+        },
+        {
+          "id": "D",
+          "text": "Cây có tán đã định hình."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "108 (PDF 24L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE09-P1-C17",
+      "originalNumber": 17,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Các khu bảo tồn thiên nhiên có vai trò nào sau đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cung cấp động vật rừng quý hiếm để xuất khẩu."
+        },
+        {
+          "id": "B",
+          "text": "Làm tăng diện tích đất trồng cây công nghiệp."
+        },
+        {
+          "id": "C",
+          "text": "Làm tăng sản lượng gỗ quý cho xuất khẩu."
+        },
+        {
+          "id": "D",
+          "text": "Bảo tồn nguồn gene các loài động, thực vật rừng."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "108 (PDF 24L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE09-P1-C18",
+      "originalNumber": 18,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Sữa bò tươi nguyên chất là sản phẩm của ngành nào sau đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thuỷ sản."
+        },
+        {
+          "id": "B",
+          "text": "Trồng trọt."
+        },
+        {
+          "id": "C",
+          "text": "Lâm nghiệp."
+        },
+        {
+          "id": "D",
+          "text": "Chăn nuôi."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "108 (PDF 24L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE09-P1-C19",
+      "originalNumber": 19,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Mô hình nào sau đây không phải là mô hình chăn nuôi công nghệ cao?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mô hình nuôi dê chăn thả tự do."
+        },
+        {
+          "id": "B",
+          "text": "Mô hình chăn nuôi lợn gắn chip."
+        },
+        {
+          "id": "C",
+          "text": "Mô hình nuôi gà đẻ thu trứng tự động."
+        },
+        {
+          "id": "D",
+          "text": "Mô hình chăn nuôi bò sử dụng robot."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "108 (PDF 24L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE09-P1-C20",
+      "originalNumber": 20,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Loại thức ăn thuỷ sản nào sau đây có hàm lượng tinh bột cao nhất?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bột cá."
+        },
+        {
+          "id": "B",
+          "text": "Cỏ tươi."
+        },
+        {
+          "id": "C",
+          "text": "Bột ngô."
+        },
+        {
+          "id": "D",
+          "text": "Cá tạp."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "108 (PDF 24L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE09-P1-C21",
+      "originalNumber": 21,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Chăm sóc rừng giai đoạn non có vai trò nào sau đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giúp cây bụi phát triển mạnh."
+        },
+        {
+          "id": "B",
+          "text": "Giúp cây rừng sinh trưởng nhanh."
+        },
+        {
+          "id": "C",
+          "text": "Giúp sâu bệnh hại phát triển nhanh."
+        },
+        {
+          "id": "D",
+          "text": "Giúp cây dây leo phát triển mạnh."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "109 (PDF 24R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE09-P1-C22",
+      "originalNumber": 22,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Sinh sản của các loài cá chép có đặc điểm nào sau đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sinh sản bằng cách đẻ con."
+        },
+        {
+          "id": "B",
+          "text": "Cá cái ấp trứng trong miệng."
+        },
+        {
+          "id": "C",
+          "text": "Cá đực ấp trứng trong miệng."
+        },
+        {
+          "id": "D",
+          "text": "Sinh sản bằng cách đẻ trứng."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "109 (PDF 24R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE09-P1-C23",
+      "originalNumber": 23,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Trong chăn nuôi, kiểu chuồng hở có ưu điểm nào sau đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Áp dụng công nghệ hiện đại."
+        },
+        {
+          "id": "B",
+          "text": "Kiểm soát được nhiệt độ chuồng nuôi."
+        },
+        {
+          "id": "C",
+          "text": "Chi phí đầu tư ban đầu thấp."
+        },
+        {
+          "id": "D",
+          "text": "Dễ kiểm soát dịch bệnh."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "109 (PDF 24R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE09-P1-C24",
+      "originalNumber": 24,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Khi nuôi cá rô phi thâm canh trong lồng, loại thức ăn nào sau đây được lựa chọn để cho ăn giúp cá sinh trưởng, phát triển tốt, đạt năng suất cao?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thức ăn tươi sống."
+        },
+        {
+          "id": "B",
+          "text": "Thức ăn bổ sung."
+        },
+        {
+          "id": "C",
+          "text": "Thức ăn hỗn hợp."
+        },
+        {
+          "id": "D",
+          "text": "Thức ăn xanh."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "109 (PDF 24R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE09-P2-C01",
+      "originalNumber": 1,
+      "sectionId": "P2",
+      "type": "true_false",
+      "content": "Cá song là một trong những loài thuỷ sản nước mặn có giá trị kinh tế cao, có thể nuôi trong ao đất. Trong quá trình nuôi, cá song dễ bị bệnh hoại tử thần kinh do Betanodavirus gây ra. Người ta có thể sử dụng kĩ thuật PCR để phát hiện mầm bệnh hoại tử thần kinh trên cá song. Betanodavirus kí sinh trong tế bào thần kinh và võng mạc của cá. Virus phát triển mạnh khi nhiệt độ môi trường khoảng 25 – 30°C. Khi bị bệnh, cá có triệu chứng bỏ ăn, bơi không định hướng, xoay tròn. Bệnh lưu hành rộng, tốc độ lây lan nhanh, có thể gây chết từ 70% đến 100% ở cá có chiều dài khoảng 2 – 4 cm (giai đoạn cá hương).",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Khi cá song bị bệnh hoại tử thần kinh, cần tăng cường lượng thức ăn cho cá để tăng cường sức đề kháng."
+        },
+        {
+          "id": "b",
+          "text": "Sử dụng kĩ thuật PCR phát hiện sớm và chính xác bệnh hoại tử thần kinh ở cá song để kịp thời xử lí, giảm thiểu thiệt hại kinh tế cho người nuôi."
+        },
+        {
+          "id": "c",
+          "text": "Nhiệt độ môi trường có ảnh hưởng đến sự phát triển bệnh hoại tử thần kinh trên cá song."
+        },
+        {
+          "id": "d",
+          "text": "Tác nhân gây bệnh hoại tử thần kinh trên cá song là Betanodavirus."
+        }
+      ],
+      "correctAnswer": {
+        "a": false,
+        "b": true,
+        "c": true,
+        "d": true
+      },
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 1,
+      "sourcePage": "109 (PDF 24R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE09-P2-C02",
+      "originalNumber": 2,
+      "sectionId": "P2",
+      "type": "true_false",
+      "content": "Hiện nay, mô hình nuôi cá rô phi trong lồng trên sông theo quy định được nhiều địa phương trong cả nước khuyến khích mở rộng. Bố trí các lồng nuôi thành từng cụm để thuận lợi cho việc chăm sóc và bảo vệ. Tuy nhiên, với mô hình này các hộ nuôi thường khó kiểm soát được dịch bệnh nên rất dễ phát tán nguồn bệnh khi mầm bệnh xuất hiện.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Nuôi cá rô phi trong lồng trên sông theo quy hoạch nhằm tận dụng các điều kiện tự nhiên góp phần cung cấp sản phẩm thuỷ sản cho tiêu dùng."
+        },
+        {
+          "id": "b",
+          "text": "Khi dịch bệnh xảy ra, người nuôi sử dụng thuốc kháng sinh phun lên mặt nước lồng nuôi để trị bệnh cho cá."
+        },
+        {
+          "id": "c",
+          "text": "Tận dụng dòng chảy của sông để cung cấp oxygen hoà tan cho cá."
+        },
+        {
+          "id": "d",
+          "text": "Các cụm lồng nuôi được xếp với mật độ hợp lí để tạo độ thông thoáng và hạn chế tồn động chất thải gây ô nhiễm môi trường nước."
+        }
+      ],
+      "correctAnswer": {
+        "a": true,
+        "b": false,
+        "c": true,
+        "d": true
+      },
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 1,
+      "sourcePage": "109–110 (PDF 24R–25L)",
+      "verificationStatus": "verified",
+      "reviewNote": "Nguyên bản sách in 'tồn động' ở ý d, giữ nguyên."
+    },
+    {
+      "questionId": "CN-NN-DE09-P2-C03",
+      "originalNumber": 3,
+      "sectionId": "P2",
+      "type": "true_false",
+      "content": "Bảng dưới đây thể hiện diện tích rừng trồng mới ở nước ta trong giai đoạn từ 2017 đến 2020.",
+      "tables": [
+        {
+          "caption": "Diện tích rừng trồng mới ở nước ta giai đoạn 2017 – 2020",
+          "unit": "Nghìn ha",
+          "headers": [
+            "Năm",
+            "Tổng số",
+            "Rừng sản xuất",
+            "Rừng phòng hộ",
+            "Rừng đặc dụng"
+          ],
+          "rows": [
+            [
+              "2017",
+              "284,9",
+              "267,7",
+              "15,1",
+              "2,1"
+            ],
+            [
+              "2018",
+              "282,4",
+              "268,0",
+              "12,5",
+              "1,9"
+            ],
+            [
+              "2019",
+              "268,4",
+              "255,9",
+              "11,1",
+              "1,4"
+            ],
+            [
+              "2020",
+              "269,9",
+              "260,3",
+              "7,8",
+              "1,8"
+            ]
+          ],
+          "source": "Niên giám thống kê năm 2023, NXB Thống kê"
+        }
+      ],
+      "images": [
+        {
+          "src": "/exam-images/de9-p2-c3-bang-rung.png",
+          "alt": "Ảnh bảng gốc diện tích rừng trồng mới 2017–2020",
+          "caption": "Ảnh đối chiếu từ đề thi gốc (trang 110)",
+          "isReferenceForTable": true
+        }
+      ],
+      "statements": [
+        {
+          "id": "a",
+          "text": "Diện tích rừng sản xuất trồng mới năm 2018 lớn hơn năm 2017 là 0,3 nghìn ha góp phần tạo công ăn việc làm cho người dân."
+        },
+        {
+          "id": "b",
+          "text": "Năm 2019, so với tổng diện tích rừng trồng mới, tỉ lệ diện tích rừng phòng hộ trồng mới thấp hơn tỉ lệ rừng sản xuất trồng mới là 88,7%."
+        },
+        {
+          "id": "c",
+          "text": "Ở những khu vực đất có độ dốc cao, để tăng sản lượng gỗ nên khai thác rừng đặc dụng bằng phương thức khai thác trắng."
+        },
+        {
+          "id": "d",
+          "text": "Trong giai đoạn từ 2017 đến 2020, tổng diện tích rừng trồng mới năm 2017 là lớn nhất."
+        }
+      ],
+      "correctAnswer": {
+        "a": true,
+        "b": false,
+        "c": false,
+        "d": true
+      },
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 1,
+      "sourcePage": "110 (PDF 25L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE09-P2-C04",
+      "originalNumber": 4,
+      "sectionId": "P2",
+      "type": "true_false",
+      "content": "Khai thác thuỷ sản tạo sinh kế cho người dân. Trong quá trình khai thác, ngư dân thường sử dụng các loại ngư cụ như lưới kéo, lưới rê, lưới vây, câu,... Sản lượng thuỷ sản biển và nội địa được khai thác trong giai đoạn từ 2019 đến 2021 thể hiện ở bảng dưới đây:",
+      "tables": [
+        {
+          "caption": "Sản lượng thuỷ sản biển và nội địa giai đoạn 2019 – 2021",
+          "unit": "Nghìn tấn",
+          "headers": [
+            "Năm",
+            "Khai thác biển",
+            "Khai thác nội địa"
+          ],
+          "rows": [
+            [
+              "2019",
+              "3633,1",
+              "196,2"
+            ],
+            [
+              "2020",
+              "3700,3",
+              "196,2"
+            ],
+            [
+              "2021",
+              "3745,1",
+              "195,0"
+            ]
+          ],
+          "source": "Niên giám thống kê năm 2023, NXB Thống kê"
+        }
+      ],
+      "images": [
+        {
+          "src": "/exam-images/de9-p2-c4-bang-thuy-san.png",
+          "alt": "Ảnh bảng gốc sản lượng thuỷ sản 2019–2021",
+          "caption": "Ảnh đối chiếu từ đề thi gốc (trang 110)",
+          "isReferenceForTable": true
+        }
+      ],
+      "statements": [
+        {
+          "id": "a",
+          "text": "Trong giai đoạn từ 2019 đến 2021, sản lượng thuỷ sản nội địa được khai thác cao nhất vào năm 2021."
+        },
+        {
+          "id": "b",
+          "text": "Trong khai thác biển, ngư dân cần tuân thủ các quy định về quản lí vùng và ngư cụ góp phần bảo vệ và khai thác nguồn lợi thuỷ sản bền vững."
+        },
+        {
+          "id": "c",
+          "text": "Tổng sản lượng thuỷ sản biển được khai thác năm 2021 cao hơn năm 2020 là 44,8 nghìn tấn góp phần cung cấp nguồn thực phẩm cho nhu cầu tiêu dùng và xuất khẩu."
+        },
+        {
+          "id": "d",
+          "text": "Để tăng tổng sản lượng thuỷ sản theo hướng bền vững, cần tập trung nhân lực và các loại ngư cụ khai thác thuỷ sản vào mùa sinh sản của chúng."
+        }
+      ],
+      "correctAnswer": {
+        "a": false,
+        "b": true,
+        "c": true,
+        "d": false
+      },
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 1,
+      "sourcePage": "110 (PDF 25L)",
+      "verificationStatus": "verified"
+    }
+  ],
+  "scoringRules": {
+    "roundingDecimals": 2,
+    "trueFalseMethod": "progressive",
+    "progressivePoints": [
+      0,
+      0.1,
+      0.25,
+      0.5,
+      1
+    ],
+    "linearPointPerStatement": 0.25,
+    "multipleChoiceDefaultScore": 0.25
+  }
+}

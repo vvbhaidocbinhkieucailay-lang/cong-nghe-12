@@ -1,0 +1,947 @@
+{
+  "schemaVersion": 1,
+  "examId": "CN-NN-DE01",
+  "originalExamCode": "DE-01",
+  "title": "Đề ôn luyện số 1",
+  "subtitle": "Phần Hai – Đề ôn luyện",
+  "subject": "Công nghệ Nông nghiệp (Lâm nghiệp – Thủy sản)",
+  "category": "Đề ôn luyện",
+  "sourceFile": "DETHICNLNTS12_2025.pdf",
+  "sourceBookPages": "63–68",
+  "sourcePdfPages": "1R–4L",
+  "answerSourcePages": "113 (PDF 26R)",
+  "durationMinutes": 50,
+  "durationNote": "Áp dụng 50 phút theo chuẩn Kỳ thi Tốt nghiệp THPT 2025 môn Công nghệ (tài liệu gốc không in số phút trên đầu đề).",
+  "totalScore": 10,
+  "answerKeyStatus": "complete",
+  "hasOfficialExplanation": false,
+  "version": 1,
+  "sections": [
+    {
+      "sectionId": "P1",
+      "title": "Phần I. Trắc nghiệm nhiều phương án lựa chọn",
+      "instruction": "Mỗi câu chọn một phương án đúng.",
+      "questionType": "multiple_choice",
+      "scorePerQuestion": 0.25,
+      "maxScore": 6
+    },
+    {
+      "sectionId": "P2",
+      "title": "Phần II. Trắc nghiệm Đúng/Sai",
+      "instruction": "Trong mỗi ý a), b), c), d) ở mỗi câu, chọn đúng hoặc sai.",
+      "questionType": "true_false",
+      "scoringMethod": "progressive",
+      "progressivePoints": [
+        0,
+        0.1,
+        0.25,
+        0.5,
+        1
+      ],
+      "maxScore": 4
+    }
+  ],
+  "questions": [
+    {
+      "questionId": "CN-NN-DE01-P1-C01",
+      "originalNumber": 1,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Chọn đáp án đúng khi nói về vai trò của trồng trọt trong bối cảnh cuộc cách mạng công nghiệp 4.0.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cung cấp trứng, thịt, sữa phục vụ cho nhu cầu tiêu dùng và xuất khẩu."
+        },
+        {
+          "id": "B",
+          "text": "Cung cấp lâm sản, đặc sản cây công nghiệp phục vụ cho nhu cầu tiêu dùng."
+        },
+        {
+          "id": "C",
+          "text": "Đảm bảo an ninh lương thực, thúc đẩy sự phát triển chăn nuôi và công nghệ; tham gia vào xuất khẩu và tạo việc làm cho người lao động."
+        },
+        {
+          "id": "D",
+          "text": "Cung cấp nguồn thực phẩm giàu protein cho con người."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "63 (PDF 1R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE01-P1-C02",
+      "originalNumber": 2,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Khi nói về vai trò của thức ăn chăn nuôi, có bao nhiêu phát biểu dưới đây đúng?\n(1) Cung cấp năng lượng cho cơ thể hoạt động.\n(2) Cung cấp chất dinh dưỡng cần thiết để sinh trưởng, phát triển.\n(3) Tạo các sản phẩm chăn nuôi.\n(4) Giúp vật nuôi thích nghi với điều kiện chăm sóc.",
+      "options": [
+        {
+          "id": "A",
+          "text": "1."
+        },
+        {
+          "id": "B",
+          "text": "2."
+        },
+        {
+          "id": "C",
+          "text": "3."
+        },
+        {
+          "id": "D",
+          "text": "4."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "63 (PDF 1R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE01-P1-C03",
+      "originalNumber": 3,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Nội dung nào dưới đây là ý nghĩa của ứng dụng công nghệ tưới nước tự động trong trồng trọt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiết kiệm nước."
+        },
+        {
+          "id": "B",
+          "text": "Tiết kiệm công lao động."
+        },
+        {
+          "id": "C",
+          "text": "Bảo vệ đất trồng."
+        },
+        {
+          "id": "D",
+          "text": "Nâng cao chất lượng, giá trị dinh dưỡng của sản phẩm trồng trọt."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "63 (PDF 1R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE01-P1-C04",
+      "originalNumber": 4,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Công nghệ trồng cây trong nhà kính có ý nghĩa nào sau đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Diệt trừ sâu, bệnh hại."
+        },
+        {
+          "id": "B",
+          "text": "Kiểm soát được sâu, bệnh hại; độ ẩm, nhiệt độ của đất và không khí."
+        },
+        {
+          "id": "C",
+          "text": "Giảm chi phí đầu tư, nâng cao hiệu quả kinh tế."
+        },
+        {
+          "id": "D",
+          "text": "Tạo ra các sản phẩm trồng trọt không cần sử dụng phân bón và thuốc bảo vệ thực phẩm."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "63 (PDF 1R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE01-P1-C05",
+      "originalNumber": 5,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Yếu tố nào dưới đây quan trọng nhất trong quy trình trồng trọt, quy định năng suất, phẩm chất của nông sản?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giống cây trồng."
+        },
+        {
+          "id": "B",
+          "text": "Ánh sáng."
+        },
+        {
+          "id": "C",
+          "text": "Dinh dưỡng."
+        },
+        {
+          "id": "D",
+          "text": "Nước."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "64 (PDF 2L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE01-P1-C06",
+      "originalNumber": 6,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Nhờ ứng dụng công nghệ cao, đặc biệt là công nghệ sinh học, công tác giống vật nuôi đã đạt được nhiều thành tựu nổi bật. Thành tựu nào dưới đây không thuộc công tác giống vật nuôi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cấy truyền phôi tạo được số lượng lớn vật nuôi từ vật nuôi mẹ cao sản."
+        },
+        {
+          "id": "B",
+          "text": "Thụ tinh nhân tạo nâng cao chất lượng giống vật nuôi."
+        },
+        {
+          "id": "C",
+          "text": "Công nghệ gene giúp phát hiện sớm giới tính của phôi, đáp ứng nhu cầu sản xuất."
+        },
+        {
+          "id": "D",
+          "text": "Công nghệ thông tin, cơ giới hoá, tự động hoá giúp giải phóng sức lao động cho người chăn nuôi."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "64 (PDF 2L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE01-P1-C07",
+      "originalNumber": 7,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Nội dung nào dưới đây không phải là vai trò của chăn nuôi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cung cấp nguồn thực phẩm giàu protein cho con người."
+        },
+        {
+          "id": "B",
+          "text": "Cung cấp nguyên liệu cho chế biến và xuất khẩu."
+        },
+        {
+          "id": "C",
+          "text": "Cung cấp dược liệu quý giúp cải thiện sức khoẻ con người."
+        },
+        {
+          "id": "D",
+          "text": "Cung cấp phân bón cho trồng trọt."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "64 (PDF 2L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE01-P1-C08",
+      "originalNumber": 8,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Giống vật nuôi nào sau đây là giống bản địa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vịt cỏ."
+        },
+        {
+          "id": "B",
+          "text": "Bò Red Sindhi."
+        },
+        {
+          "id": "C",
+          "text": "Ngan Pháp."
+        },
+        {
+          "id": "D",
+          "text": "Lợn Yorkshire."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "64 (PDF 2L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE01-P1-C09",
+      "originalNumber": 9,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Nội dung nào dưới đây không phải là vai trò của lâm nghiệp?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cung cấp lâm sản, đặc sản cây công nghiệp phục vụ cho nhu cầu tiêu dùng và xuất khẩu."
+        },
+        {
+          "id": "B",
+          "text": "Cung cấp nguyên liệu cho công nghiệp, nông nghiệp, xây dựng cơ bản."
+        },
+        {
+          "id": "C",
+          "text": "Bảo vệ môi trường sinh thái."
+        },
+        {
+          "id": "D",
+          "text": "Cung cấp lương thực, dược liệu cho con người."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "64 (PDF 2L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE01-P1-C10",
+      "originalNumber": 10,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Trồng rừng phòng hộ đầu nguồn có vai trò quan trọng nào sau đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giúp điều tiết nguồn nước, hạn chế lũ lụt."
+        },
+        {
+          "id": "B",
+          "text": "Bảo vệ môi trường sinh thái trong các khu dân cư."
+        },
+        {
+          "id": "C",
+          "text": "Bảo vệ môi trường sinh thái trong các khu công nghiệp."
+        },
+        {
+          "id": "D",
+          "text": "Ngăn chặn sự xâm lấn của nước mặn vào đồng ruộng."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "64 (PDF 2L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE01-P1-C11",
+      "originalNumber": 11,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Phát biểu nào sau đây đúng khi nói về nhiệm vụ của người dân trong công tác bảo vệ và khai thác rừng bền vững?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phòng trừ sinh vật gây hại rừng."
+        },
+        {
+          "id": "B",
+          "text": "Thông báo kịp thời cho cơ quan có thẩm quyền hoặc chủ rừng về cháy rừng, sinh vật gây hại rừng và hành vi vi phạm về quản lí, bảo vệ rừng."
+        },
+        {
+          "id": "C",
+          "text": "Tổ chức thực hiện công tác tuyên truyền, giáo dục pháp luật về bảo vệ và phát triển rừng."
+        },
+        {
+          "id": "D",
+          "text": "Kiểm tra, thanh tra việc chấp hành pháp luật về bảo vệ và phát triển rừng trên địa bàn."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "64–65 (PDF 2L–2R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE01-P1-C12",
+      "originalNumber": 12,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Cung cấp lâm sản, cây công nghiệp phục vụ cho nhu cầu tiêu dùng và xuất khẩu là một trong những vai trò quan trọng của",
+      "options": [
+        {
+          "id": "A",
+          "text": "chăn nuôi."
+        },
+        {
+          "id": "B",
+          "text": "lâm nghiệp."
+        },
+        {
+          "id": "C",
+          "text": "trồng trọt."
+        },
+        {
+          "id": "D",
+          "text": "thuỷ sản."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "65 (PDF 2R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE01-P1-C13",
+      "originalNumber": 13,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Nội dung nào sau đây không phải là đặc trưng cơ bản của sản xuất lâm nghiệp?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sản xuất quanh năm, ít phụ thuộc vào điều kiện tự nhiên."
+        },
+        {
+          "id": "B",
+          "text": "Ngành sản xuất đa dạng sản phẩm và có nhiều lợi ích đặc thù."
+        },
+        {
+          "id": "C",
+          "text": "Đối tượng là cơ thể sống, có chu kì sinh trưởng dài."
+        },
+        {
+          "id": "D",
+          "text": "Địa bàn rộng lớn, khó khăn về giao thông và cơ sở vật chất."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "65 (PDF 2R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE01-P1-C14",
+      "originalNumber": 14,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Khi nói về vai trò của thuỷ sản, những phát biểu nào dưới đây đúng?\n(1) Cung cấp thực phẩm giàu protein cho con người và một số vật nuôi khác.\n(2) Tạo công ăn việc làm, giúp người dân tăng thu nhập và ổn định đời sống.\n(3) Khẳng định chủ quyền biển đảo, bảo vệ an ninh quốc phòng vùng biển đảo.\n(4) Cung cấp và xuất khẩu nhiều giống nuôi đóng góp vào sự phát triển kinh tế.",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1), (2), (3)."
+        },
+        {
+          "id": "B",
+          "text": "(1), (3), (4)."
+        },
+        {
+          "id": "C",
+          "text": "(1), (2), (4)."
+        },
+        {
+          "id": "D",
+          "text": "(2), (3), (4)."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "65 (PDF 2R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE01-P1-C15",
+      "originalNumber": 15,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Tiêu chí nào sau đây không phải là một trong những yêu cầu chính của môi trường nuôi thuỷ sản?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nhiệt độ nước."
+        },
+        {
+          "id": "B",
+          "text": "Độ trong của nước."
+        },
+        {
+          "id": "C",
+          "text": "Vùng nước."
+        },
+        {
+          "id": "D",
+          "text": "Vi sinh vật trong nước."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "65 (PDF 2R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE01-P1-C16",
+      "originalNumber": 16,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Những yếu tố nào trong môi trường không ảnh hưởng đến hàm lượng oxygen hoà tan trong nước?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Độ mặn."
+        },
+        {
+          "id": "B",
+          "text": "Sinh vật phù du."
+        },
+        {
+          "id": "C",
+          "text": "Oxygen khí quyển."
+        },
+        {
+          "id": "D",
+          "text": "Độ trong của nước."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "65 (PDF 2R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE01-P1-C17",
+      "originalNumber": 17,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Nội dung nào sau đây đúng khi nói về giống trong nuôi trồng thuỷ sản?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giống quyết định khả năng sinh trưởng và mật độ thuỷ sản trong môi trường nuôi."
+        },
+        {
+          "id": "B",
+          "text": "Giống quyết định khả năng sinh sản và hiệu quả khai thác thuỷ sản."
+        },
+        {
+          "id": "C",
+          "text": "Giống là yếu tố chính quyết định môi trường sống của thuỷ sản."
+        },
+        {
+          "id": "D",
+          "text": "Giống quyết định năng suất và chất lượng sản phẩm thuỷ sản."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "65 (PDF 2R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE01-P1-C18",
+      "originalNumber": 18,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Trong quá trình sinh sản, yếu tố nào sau đây ảnh hưởng nhiều nhất đến cá?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nhiệt độ môi trường nước nuôi."
+        },
+        {
+          "id": "B",
+          "text": "Lượng thức ăn."
+        },
+        {
+          "id": "C",
+          "text": "Loại thức ăn."
+        },
+        {
+          "id": "D",
+          "text": "Ánh sáng và độ sâu của nước."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "66 (PDF 3L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE01-P1-C19",
+      "originalNumber": 19,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Trong kĩ thuật nuôi cá nước ngọt trong lồng, nên đặt lồng nuôi ở vị trí nào sau đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nơi có nguồn nước thải chăn nuôi."
+        },
+        {
+          "id": "B",
+          "text": "Nơi thoáng gió, có dòng chảy mạnh."
+        },
+        {
+          "id": "C",
+          "text": "Nơi có nhiều tàu thuyền qua lại."
+        },
+        {
+          "id": "D",
+          "text": "Nơi thoáng gió, có dòng chảy nhẹ."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "66 (PDF 3L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE01-P1-C20",
+      "originalNumber": 20,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Quy trình nào dưới đây thể hiện đúng quy trình nuôi thuỷ sản ở nước ta?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chuẩn bị ao nuôi – Lựa chọn và thả giống – Quản lí, chăm sóc – Thu hoạch."
+        },
+        {
+          "id": "B",
+          "text": "Lựa chọn và thả giống – Chuẩn bị ao nuôi – Quản lí, chăm sóc – Thu hoạch."
+        },
+        {
+          "id": "C",
+          "text": "Chuẩn bị ao nuôi – Quản lí, chăm sóc – Lựa chọn, thả giống – Thu hoạch."
+        },
+        {
+          "id": "D",
+          "text": "Lựa chọn giống – Thu hoạch – Chuẩn bị ao nuôi – Quản lí, chăm sóc."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "66 (PDF 3L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE01-P1-C21",
+      "originalNumber": 21,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Để tạo ra dòng cá tra có khả năng chịu mặn, sinh trưởng nhanh và dòng tôm thẻ chân trắng có tốc độ tăng trưởng nhanh, ở nước ta đã ứng dụng công nghệ nào trong chọn và nhân giống?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Công nghệ Biofloc."
+        },
+        {
+          "id": "B",
+          "text": "Công nghệ cảm biến, IoT."
+        },
+        {
+          "id": "C",
+          "text": "Công nghệ gene."
+        },
+        {
+          "id": "D",
+          "text": "Công nghệ chỉ thị phân tử."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "66 (PDF 3L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE01-P1-C22",
+      "originalNumber": 22,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "“Năm 2022 cả nước đã khai thác 19,7 triệu m³ gỗ. Giá trị xuất khẩu lâm sản năm 2022 ước đạt khoảng 16,928 tỉ USD, tăng 6,1% so với năm 2021. Trong đó xuất khẩu gỗ và sản phẩm từ gỗ ước đạt 15,85 tỉ USD, còn lại là lâm sản ngoài gỗ.” (Theo báo cáo của Tổng cục Lâm nghiệp – nay là Cục Lâm nghiệp và Kiểm lâm).\nTheo đoạn thông tin trên thì phát biểu nào sau đây là đúng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tổng giá trị xuất khẩu lâm sản của nước ta trong giai đoạn 2021 – 2022 ước đạt là 32,883 tỉ USD."
+        },
+        {
+          "id": "B",
+          "text": "Giá trị xuất khẩu lâm sản của nước ta năm 2021 ước tính là 15,85 tỉ USD."
+        },
+        {
+          "id": "C",
+          "text": "Giá trị xuất khẩu gỗ của nước ta năm 2022 ước tính đạt 16,928 tỉ USD."
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các ý trên đều đúng."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "66 (PDF 3L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE01-P1-C23",
+      "originalNumber": 23,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Nội dung nào dưới đây không thuộc yêu cầu của con giống trước khi đưa ra thị trường?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thuộc danh mục loài thuỷ sản được phép kinh doanh tại Việt Nam."
+        },
+        {
+          "id": "B",
+          "text": "Không cần chứng nhận kiểm dịch của các cơ quan chức năng."
+        },
+        {
+          "id": "C",
+          "text": "Có chất lượng phù hợp tiêu chuẩn công bố áp dụng."
+        },
+        {
+          "id": "D",
+          "text": "Được công bố tiêu chuẩn áp dụng và công bố hợp quy theo quy định."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "67 (PDF 3R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE01-P1-C24",
+      "originalNumber": 24,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Khi tham quan một trại nuôi tôm, các học sinh nghe chủ hộ nuôi giới thiệu về quá trình chăm sóc, quản lí ao tôm và ghi chép lại. Dựa vào kiến thức đã học, cho biết nội dung nào trong quá trình chăm sóc, quản lí ao tôm tại đây chưa phù hợp.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lượng thức ăn, kích cỡ viên thức ăn cho tôm cần thay đổi phù hợp với từng giai đoạn phát triển của tôm."
+        },
+        {
+          "id": "B",
+          "text": "Hằng ngày thay 70% nước trong ao nuôi để đảm bảo chất lượng nước."
+        },
+        {
+          "id": "C",
+          "text": "Tình trạng bắt mồi và sử dụng thức ăn của tôm cần được kiểm tra bằng cách sử dụng sàng cho ăn."
+        },
+        {
+          "id": "D",
+          "text": "Thường xuyên kiểm tra các chỉ tiêu chất lượng nước để có biện pháp xử lí kịp thời."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "67 (PDF 3R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE01-P2-C01",
+      "originalNumber": 1,
+      "sectionId": "P2",
+      "type": "true_false",
+      "content": "Một nhóm học sinh khi thực hiện nhiệm vụ “Nêu yêu cầu cơ bản đối với người lao động của một số ngành nghề phổ biến trong lâm nghiệp” đã đưa ra các yêu cầu như sau:",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Có sức khoẻ tốt, chăm chỉ, chịu khó và có trách nhiệm cao trong công việc."
+        },
+        {
+          "id": "b",
+          "text": "Có kiến thức cơ bản về quy luật phát sinh, phát triển của cây rừng."
+        },
+        {
+          "id": "c",
+          "text": "Có khả năng sử dụng, vận hành các thiết bị, máy móc trong trồng rừng, chăm sóc rừng, khai thác và bảo vệ rừng."
+        },
+        {
+          "id": "d",
+          "text": "Yêu thích các môn học như Ngữ văn, Toán, Tiếng Anh."
+        }
+      ],
+      "correctAnswer": {
+        "a": true,
+        "b": true,
+        "c": true,
+        "d": false
+      },
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 1,
+      "sourcePage": "67 (PDF 3R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE01-P2-C02",
+      "originalNumber": 2,
+      "sectionId": "P2",
+      "type": "true_false",
+      "content": "Một nhóm học sinh được giao tìm hiểu về ứng dụng công nghệ sinh học trong chế biến thức ăn giàu lysine từ phế phụ phẩm cá tra cho động vật thuỷ sản. Nhóm học sinh đưa ra một số nhận định về thức ăn sau chế biến như sau:",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Giảm hàm lượng lysine trong thức ăn."
+        },
+        {
+          "id": "b",
+          "text": "Nâng cao dinh dưỡng trong thức ăn."
+        },
+        {
+          "id": "c",
+          "text": "Tăng hàm lượng lysine trong thức ăn."
+        },
+        {
+          "id": "d",
+          "text": "Trong quy trình chế biến có bổ sung enzyme thuỷ phân protein, thức ăn sau chế biến giàu dinh dưỡng, dễ tiêu hoá."
+        }
+      ],
+      "correctAnswer": {
+        "a": false,
+        "b": true,
+        "c": true,
+        "d": true
+      },
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 1,
+      "sourcePage": "67 (PDF 3R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE01-P2-C03",
+      "originalNumber": 3,
+      "sectionId": "P2",
+      "type": "true_false",
+      "content": "Ngao là loài thuỷ sản được nuôi ở bãi triều, có những đặc điểm về chuẩn bị nơi nuôi và quá trình chăm sóc đặc biệt.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Ngao là loài thuỷ sản nước mặn."
+        },
+        {
+          "id": "b",
+          "text": "Cho ngao ăn một lần trong ngày khi thuỷ triều xuống."
+        },
+        {
+          "id": "c",
+          "text": "Ngao là loài ăn lọc, chúng ăn các sinh vật phù du và mùn bã hữu cơ trong nước."
+        },
+        {
+          "id": "d",
+          "text": "Ngao có thể nuôi trên sông, đầm, hồ thuỷ điện."
+        }
+      ],
+      "correctAnswer": {
+        "a": true,
+        "b": false,
+        "c": true,
+        "d": false
+      },
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 1,
+      "sourcePage": "68 (PDF 4L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE01-P2-C04",
+      "originalNumber": 4,
+      "sectionId": "P2",
+      "type": "true_false",
+      "content": "Khi thăm ao cá vào sáng sớm thấy có hiện tượng: cá bơi lờ đờ, nổi đầu thành đàn, phản ứng chậm với tiếng động.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Hàm lượng oxygen hoà tan trong nước ao nuôi thấp hơn nhu cầu của cá."
+        },
+        {
+          "id": "b",
+          "text": "Có thể dùng quạt nước hoặc sục khí để làm tăng hàm lượng oxygen hoà tan trong nước ao nuôi."
+        },
+        {
+          "id": "c",
+          "text": "Nên chuyển bớt cá sang ao khác để giảm mật độ nuôi trong ao."
+        },
+        {
+          "id": "d",
+          "text": "Sử dụng các thuốc hoặc sản phẩm có tác dụng diệt khuẩn cho cá ăn để làm giảm các triệu chứng trên."
+        }
+      ],
+      "correctAnswer": {
+        "a": true,
+        "b": true,
+        "c": true,
+        "d": false
+      },
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 1,
+      "sourcePage": "68 (PDF 4L)",
+      "verificationStatus": "verified"
+    }
+  ],
+  "scoringRules": {
+    "roundingDecimals": 2,
+    "trueFalseMethod": "progressive",
+    "progressivePoints": [
+      0,
+      0.1,
+      0.25,
+      0.5,
+      1
+    ],
+    "linearPointPerStatement": 0.25,
+    "multipleChoiceDefaultScore": 0.25
+  }
+}

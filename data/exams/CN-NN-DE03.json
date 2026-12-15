@@ -1,0 +1,956 @@
+{
+  "schemaVersion": 1,
+  "examId": "CN-NN-DE03",
+  "originalExamCode": "DE-03",
+  "title": "Đề ôn luyện số 3",
+  "subtitle": "Phần Hai – Đề ôn luyện",
+  "subject": "Công nghệ Nông nghiệp (Lâm nghiệp – Thủy sản)",
+  "category": "Đề ôn luyện",
+  "sourceFile": "DETHICNLNTS12_2025.pdf",
+  "sourceBookPages": "74–78",
+  "sourcePdfPages": "7L–9L",
+  "answerSourcePages": "114 (PDF 27L)",
+  "durationMinutes": 50,
+  "durationNote": "Áp dụng 50 phút theo chuẩn Kỳ thi Tốt nghiệp THPT 2025 môn Công nghệ (tài liệu gốc không in số phút trên đầu đề).",
+  "totalScore": 10,
+  "answerKeyStatus": "complete",
+  "hasOfficialExplanation": false,
+  "version": 1,
+  "sections": [
+    {
+      "sectionId": "P1",
+      "title": "Phần I. Trắc nghiệm nhiều phương án lựa chọn",
+      "instruction": "Mỗi câu chọn một phương án đúng.",
+      "questionType": "multiple_choice",
+      "scorePerQuestion": 0.25,
+      "maxScore": 6
+    },
+    {
+      "sectionId": "P2",
+      "title": "Phần II. Trắc nghiệm Đúng/Sai",
+      "instruction": "Trong mỗi ý a), b), c), d) ở mỗi câu, chọn đúng hoặc sai.",
+      "questionType": "true_false",
+      "scoringMethod": "progressive",
+      "progressivePoints": [
+        0,
+        0.1,
+        0.25,
+        0.5,
+        1
+      ],
+      "maxScore": 4
+    }
+  ],
+  "questions": [
+    {
+      "questionId": "CN-NN-DE03-P1-C01",
+      "originalNumber": 1,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Chỉ số nào dùng để xác định độ chua của đất trồng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "pH."
+        },
+        {
+          "id": "B",
+          "text": "NaCl."
+        },
+        {
+          "id": "C",
+          "text": "CaSO₄."
+        },
+        {
+          "id": "D",
+          "text": "EC."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "74 (PDF 7L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE03-P1-C02",
+      "originalNumber": 2,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Đất xám bạc màu là loại đất có tầng canh tác",
+      "options": [
+        {
+          "id": "A",
+          "text": "dày."
+        },
+        {
+          "id": "B",
+          "text": "mỏng."
+        },
+        {
+          "id": "C",
+          "text": "trung bình."
+        },
+        {
+          "id": "D",
+          "text": "yếu."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "74 (PDF 7L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE03-P1-C03",
+      "originalNumber": 3,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Sản phẩm nào sau đây được chế biến từ sản phẩm chăn nuôi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Surimi."
+        },
+        {
+          "id": "B",
+          "text": "Sữa chua."
+        },
+        {
+          "id": "C",
+          "text": "Bột nấm linh chi."
+        },
+        {
+          "id": "D",
+          "text": "Cá hộp."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "74 (PDF 7L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE03-P1-C04",
+      "originalNumber": 4,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Yếu tố quan trọng nhất quyết định chất lượng sản phẩm chăn nuôi là",
+      "options": [
+        {
+          "id": "A",
+          "text": "giống vật nuôi."
+        },
+        {
+          "id": "B",
+          "text": "điều kiện nuôi dưỡng."
+        },
+        {
+          "id": "C",
+          "text": "biện pháp chăm sóc."
+        },
+        {
+          "id": "D",
+          "text": "mục đích chăn nuôi."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "74 (PDF 7L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE03-P1-C05",
+      "originalNumber": 5,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Phát biểu nào dưới đây đúng khi nói về khẩu phần ăn của vật nuôi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Được cụ thể hoá bằng các loại thức ăn của vật nuôi với khối lượng hoặc tỉ lệ nhất định."
+        },
+        {
+          "id": "B",
+          "text": "Mức ăn cần cung cấp cho một vật nuôi trong một ngày đêm."
+        },
+        {
+          "id": "C",
+          "text": "Tổng khối lượng thức ăn cần cung cấp cho một vật nuôi trong một ngày đêm."
+        },
+        {
+          "id": "D",
+          "text": "Lượng chất dinh dưỡng cần cung cấp cho vật nuôi trong một thời điểm."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "74 (PDF 7L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE03-P1-C06",
+      "originalNumber": 6,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Khi nghiên cứu kĩ thuật xác định giới tính của phôi có các phát biểu sau:\n(1) Là kĩ thuật xác định sớm giới tính của vật nuôi ngay trong giai đoạn phôi.\n(2) Làm tăng hiệu quả của công nghệ cấy truyền phôi khi xác định được giới tính trước khi cấy.\n(3) Giúp tạo ra các đàn vật nuôi có giới tính phù hợp với hướng sản xuất.\n(4) Là kĩ thuật điều khiển giới tính của vật nuôi theo mục đích chăn nuôi.\nTổ hợp trả lời nào dưới đây đúng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1), (2), (3)."
+        },
+        {
+          "id": "B",
+          "text": "(1), (2), (4)."
+        },
+        {
+          "id": "C",
+          "text": "(1), (3), (4)."
+        },
+        {
+          "id": "D",
+          "text": "(2), (3), (4)."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "74 (PDF 7L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE03-P1-C07",
+      "originalNumber": 7,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Khi cải tạo đất chua có thể sử dụng nguyên liệu nào để bón vào đất?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bón muối."
+        },
+        {
+          "id": "B",
+          "text": "Bón phân đạm."
+        },
+        {
+          "id": "C",
+          "text": "Bón phân lân."
+        },
+        {
+          "id": "D",
+          "text": "Bón vôi."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "74 (PDF 7L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE03-P1-C08",
+      "originalNumber": 8,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Đâu không phải là biện pháp cải tạo đất xám bạc màu hợp lí?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trồng một loại cây liên tục trong nhiều năm."
+        },
+        {
+          "id": "B",
+          "text": "Trồng xen cây họ Đậu."
+        },
+        {
+          "id": "C",
+          "text": "Sử dụng giống ngắn ngày."
+        },
+        {
+          "id": "D",
+          "text": "Bón phân hữu cơ."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "75 (PDF 7R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE03-P1-C09",
+      "originalNumber": 9,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Dựa vào tiêu chí nào để phân chia các loại môi trường nuôi thuỷ sản thành nước mặn, nước ngọt, nước lợ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Độ mặn."
+        },
+        {
+          "id": "B",
+          "text": "Độ trong."
+        },
+        {
+          "id": "C",
+          "text": "Hàm lượng oxygen hoà tan."
+        },
+        {
+          "id": "D",
+          "text": "Sinh vật phù du."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "75 (PDF 7R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE03-P1-C10",
+      "originalNumber": 10,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Hàm lượng oxygen hoà tan trong nước có nguồn gốc chủ yếu từ",
+      "options": [
+        {
+          "id": "A",
+          "text": "oxygen khí quyển."
+        },
+        {
+          "id": "B",
+          "text": "quá trình quang hợp của sinh vật phù du."
+        },
+        {
+          "id": "C",
+          "text": "quá trình hô hấp của thực vật thuỷ sinh."
+        },
+        {
+          "id": "D",
+          "text": "quá trình hô hấp của vi sinh vật."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "75 (PDF 7R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE03-P1-C11",
+      "originalNumber": 11,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Phát biểu nào sau đây đúng khi nói về đặc trưng của sản xuất lâm nghiệp?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Địa bàn phức tạp, thuận lợi về giao thông và cơ sở vật chất."
+        },
+        {
+          "id": "B",
+          "text": "Địa bàn đồng nhất, khó khăn về giao thông và cơ sở vật chất."
+        },
+        {
+          "id": "C",
+          "text": "Địa bàn đồng nhất, thuận lợi về giao thông và cơ sở vật chất."
+        },
+        {
+          "id": "D",
+          "text": "Địa bàn phức tạp, khó khăn về giao thông và cơ sở vật chất."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "75 (PDF 7R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE03-P1-C12",
+      "originalNumber": 12,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Phát biểu nào sau đây đúng khi nói về tính thời vụ của sản xuất lâm nghiệp?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Có tính thời vụ cao, thể hiện ở các mùa trong năm và các năm trong chu kì sản xuất."
+        },
+        {
+          "id": "B",
+          "text": "Không có tính thời vụ, hoạt động sản xuất được tiến hành trải đều trong năm."
+        },
+        {
+          "id": "C",
+          "text": "Tính thời vụ thể hiện trong các năm của chu kì sản xuất, trong mỗi năm các hoạt động sản xuất diễn ra đồng đều."
+        },
+        {
+          "id": "D",
+          "text": "Có tính thời vụ cao, thường tập trung vào các tháng cuối năm."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "75 (PDF 7R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE03-P1-C13",
+      "originalNumber": 13,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Trong hoạt động chăm sóc rừng, các công việc “tỉa cành, tỉa thưa” nhằm mục đích nào sau đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hạn chế sự cạnh tranh dinh dưỡng của cây dại với cây rừng."
+        },
+        {
+          "id": "B",
+          "text": "Hạn chế sự sinh trưởng, phát triển của cây dại."
+        },
+        {
+          "id": "C",
+          "text": "Nâng cao hiệu quả trao đổi chất và đảm bảo mật độ rừng."
+        },
+        {
+          "id": "D",
+          "text": "Nâng cao độ phì nhiêu của đất rừng."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "75 (PDF 7R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE03-P1-C14",
+      "originalNumber": 14,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Một trong những nhiệm vụ của chủ rừng trong công tác bảo vệ rừng là",
+      "options": [
+        {
+          "id": "A",
+          "text": "phòng trừ sinh vật gây hại rừng theo đúng quy định."
+        },
+        {
+          "id": "B",
+          "text": "kiểm tra, thanh tra việc chấp hành pháp luật về bảo vệ rừng trên địa bàn."
+        },
+        {
+          "id": "C",
+          "text": "tổ chức tuyên truyền, phổ biến, giáo dục pháp luật về bảo vệ và phát triển rừng."
+        },
+        {
+          "id": "D",
+          "text": "xử phạt vi phạm hành chính trong lĩnh vực quản lí, bảo vệ rừng theo quy định của pháp luật."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "76 (PDF 8L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE03-P1-C15",
+      "originalNumber": 15,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Tuổi thành thục sinh dục của cá chép là khoảng 12 đến 18 tháng tuổi, điều này có ý nghĩa gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cá chép giai đoạn 12 đến 18 tháng tuổi có thể thu hoạch."
+        },
+        {
+          "id": "B",
+          "text": "Cá chép giai đoạn 12 đến 18 tháng tuổi có sản phẩm sinh dục thành thục."
+        },
+        {
+          "id": "C",
+          "text": "Cá chép giai đoạn 12 đến 18 tháng tuổi có khối lượng cơ thể cao chất."
+        },
+        {
+          "id": "D",
+          "text": "Cá chép giai đoạn 12 đến 18 tháng tuổi có chất lượng tốt nhất."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "76 (PDF 8L)",
+      "verificationStatus": "verified",
+      "reviewNote": "Nguyên bản sách in 'cao chất' ở phương án C, giữ nguyên theo nguyên tắc bảo toàn."
+    },
+    {
+      "questionId": "CN-NN-DE03-P1-C16",
+      "originalNumber": 16,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Xu hướng phát triển thuỷ sản bền vững gồm những nội dung nào dưới đây?\n(1) Phát triển bền vững về kinh tế biển.\n(2) Phát triển bền vững về nguồn lợi thuỷ sản.\n(3) Phát triển bền vững về môi trường biển.\n(4) Phát triển bền vững về nguồn giống thuỷ sản.",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1), (2), (3)."
+        },
+        {
+          "id": "B",
+          "text": "(1), (3), (4)."
+        },
+        {
+          "id": "C",
+          "text": "(1), (2), (4)."
+        },
+        {
+          "id": "D",
+          "text": "(2), (3), (4)."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "76 (PDF 8L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE03-P1-C17",
+      "originalNumber": 17,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Hoạt động nào sau đây là nguyên nhân làm suy thoái tài nguyên rừng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trồng cây ở khu vực đô thị, nông thôn, khu công nghiệp,... làm tăng sản lượng gỗ ngoài rừng."
+        },
+        {
+          "id": "B",
+          "text": "Chặt phá rừng để mở rộng đồng cỏ phục vụ chăn thả gia súc."
+        },
+        {
+          "id": "C",
+          "text": "Lập kế hoạch, quy hoạch khai thác gỗ và sản phẩm khác từ rừng."
+        },
+        {
+          "id": "D",
+          "text": "Giao và cho thuê rừng theo quy định của pháp luật."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "76 (PDF 8L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE03-P1-C18",
+      "originalNumber": 18,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Nhóm thức ăn nào giúp động vật thuỷ sản tiêu hoá, hấp thụ chất dinh dưỡng tốt hơn?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thức ăn hỗn hợp."
+        },
+        {
+          "id": "B",
+          "text": "Chất bổ sung."
+        },
+        {
+          "id": "C",
+          "text": "Thức ăn tươi sống."
+        },
+        {
+          "id": "D",
+          "text": "Nguyên liệu."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "76 (PDF 8L)",
+      "verificationStatus": "verified",
+      "reviewNote": "Đáp án gốc trong sách ghi A (Thức ăn hỗn hợp); giữ nguyên nguyên bản để phản ánh đúng tài liệu nguồn."
+    },
+    {
+      "questionId": "CN-NN-DE03-P1-C19",
+      "originalNumber": 19,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Tiêu chí nào sau đây không đúng khi chuẩn bị ao ương nuôi cá bột lên cá hương?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Diện tích ao nuôi từ 500 m² đến 2 000 m²."
+        },
+        {
+          "id": "B",
+          "text": "Độ sâu từ 1,2 m đến 1,5 m."
+        },
+        {
+          "id": "C",
+          "text": "Thả cá ngay trong ngày sau khi lấy nước vào ao."
+        },
+        {
+          "id": "D",
+          "text": "Nước vào ao cần lọc qua lưới."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "76 (PDF 8L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE03-P1-C20",
+      "originalNumber": 20,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Kích thước tôm giống phù hợp khi thả giống vào ao nuôi là khoảng",
+      "options": [
+        {
+          "id": "A",
+          "text": "4 đến 7 mm."
+        },
+        {
+          "id": "B",
+          "text": "9 đến 12 mm."
+        },
+        {
+          "id": "C",
+          "text": "13 đến 17 mm."
+        },
+        {
+          "id": "D",
+          "text": "2 đến 4 mm."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "77 (PDF 8R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE03-P1-C21",
+      "originalNumber": 21,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Khi lượng oxygen trong nước ao nuôi tôm xuống quá thấp, biện pháp quản lí nước ao nuôi nào sau đây phù hợp?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bổ sung tôm vào ao để giảm nhu cầu oxygen, làm tăng lượng oxygen trong ao."
+        },
+        {
+          "id": "B",
+          "text": "Bật quạt nước, máy sục khí để tăng lượng oxygen trong nước."
+        },
+        {
+          "id": "C",
+          "text": "Rút bớt nước để tăng hàm lượng oxygen trong không khí hoà tan vào nước."
+        },
+        {
+          "id": "D",
+          "text": "Bổ sung thức ăn cho tôm đủ khoẻ để chống chịu với hàm lượng oxygen thấp."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "77 (PDF 8R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE03-P1-C22",
+      "originalNumber": 22,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Trong hệ thống nuôi thuỷ sản tuần hoàn, các chất độc trong nước (NH₃, H₂S,...) sẽ được vi sinh vật chuyển hoá phân giải thành những chất không độc được thực hiện trong loại bể nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bể chứa nước chất thải hoà tan."
+        },
+        {
+          "id": "B",
+          "text": "Bể lọc cơ học."
+        },
+        {
+          "id": "C",
+          "text": "Bể chứa nước sạch."
+        },
+        {
+          "id": "D",
+          "text": "Bể lọc sinh học."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "77 (PDF 8R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE03-P1-C23",
+      "originalNumber": 23,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Phát biểu nào sau đây đúng khi nói về sinh trưởng của cây rừng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Là sự tăng lên về số lượng cây rừng."
+        },
+        {
+          "id": "B",
+          "text": "Là sự tăng lên về mật độ cây rừng."
+        },
+        {
+          "id": "C",
+          "text": "Thời điểm ra hoa của cây rừng."
+        },
+        {
+          "id": "D",
+          "text": "Là sự tăng lên về chiều cao của cây rừng."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "77 (PDF 8R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE03-P1-C24",
+      "originalNumber": 24,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Để phục hồi rừng sau khai thác trắng cần phải tiến hành hoạt động nào sau đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bón phân cho cây rừng."
+        },
+        {
+          "id": "B",
+          "text": "Trồng rừng."
+        },
+        {
+          "id": "C",
+          "text": "Tưới nước cho cây rừng."
+        },
+        {
+          "id": "D",
+          "text": "Chăm sóc rừng."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "77 (PDF 8R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE03-P2-C01",
+      "originalNumber": 1,
+      "sectionId": "P2",
+      "type": "true_false",
+      "content": "Biểu đồ sau đây thể hiện diện tích rừng ở nước ta giai đoạn 2007 – 2022.\nTừ biểu đồ có thể rút ra các nhận định sau:",
+      "images": [
+        {
+          "src": "/exam-images/de3-p2-c1-bieu-do-rung.png",
+          "alt": "Biểu đồ diện tích rừng ở nước ta giai đoạn 2007 – 2022 (triệu ha)",
+          "caption": "Theo số liệu Tổng cục Lâm nghiệp – nay là Cục Lâm nghiệp và Kiểm lâm năm 2022"
+        }
+      ],
+      "statements": [
+        {
+          "id": "a",
+          "text": "Diện tích rừng sản xuất chiếm tỉ lệ cao nhất trong tổng diện tích rừng."
+        },
+        {
+          "id": "b",
+          "text": "Năm 2022, diện tích rừng phòng hộ của nước ta chiếm 13,04% tổng diện tích rừng."
+        },
+        {
+          "id": "c",
+          "text": "Năm 2021, diện tích rừng phòng hộ của nước ta chiếm 0,6% tổng diện tích rừng."
+        },
+        {
+          "id": "d",
+          "text": "Năm 2022, diện tích rừng sản xuất của nước ta chiếm 13,04% tổng diện tích rừng."
+        }
+      ],
+      "correctAnswer": {
+        "a": true,
+        "b": true,
+        "c": false,
+        "d": false
+      },
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 1,
+      "sourcePage": "77–78 (PDF 8R–9L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE03-P2-C02",
+      "originalNumber": 2,
+      "sectionId": "P2",
+      "type": "true_false",
+      "content": "Các nhận định về bảo quản sản phẩm thuỷ sản như sau:",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Bảo quản lạnh là phương pháp hạ nhiệt độ của thuỷ sản xuống thấp để ức chế hoạt động của vi sinh vật phân huỷ."
+        },
+        {
+          "id": "b",
+          "text": "Bảo quản nóng là tăng nhiệt độ của thuỷ sản để tiêu diệt các vi sinh vật phân huỷ."
+        },
+        {
+          "id": "c",
+          "text": "Làm khô là phương pháp làm giảm độ ẩm của sản phẩm thuỷ sản với mục đích bảo quản thuỷ sản trong thời gian dài."
+        },
+        {
+          "id": "d",
+          "text": "Ướp muối là phương pháp dùng nồng độ muối cao để ức chế sự phát triển của các loại vi khuẩn phân huỷ."
+        }
+      ],
+      "correctAnswer": {
+        "a": true,
+        "b": false,
+        "c": true,
+        "d": true
+      },
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 1,
+      "sourcePage": "78 (PDF 9L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE03-P2-C03",
+      "originalNumber": 3,
+      "sectionId": "P2",
+      "type": "true_false",
+      "content": "Công nghệ nuôi thuỷ sản tuần hoàn (RAS) và công nghệ Biofloc hiện đang được sử dụng trong nuôi trồng thuỷ sản. Cả hai công nghệ này đều có những ưu điểm và nhược điểm riêng.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Hai công nghệ nuôi thuỷ sản nêu trên có nhược điểm: chi phí đầu tư ban đầu cao, tiêu tốn nhiều năng lượng khi vận hành."
+        },
+        {
+          "id": "b",
+          "text": "Hai công nghệ nuôi thuỷ sản nêu trên đều góp phần giảm thiểu được rủi ro dịch bệnh và ô nhiễm môi trường."
+        },
+        {
+          "id": "c",
+          "text": "Hai công nghệ nuôi thuỷ sản nêu trên đều được áp dụng rộng rãi trong nuôi các loài thuỷ sản khác nhau."
+        },
+        {
+          "id": "d",
+          "text": "Cả hai công nghệ nuôi thuỷ nêu trên có mức tái sử dụng nước như nhau."
+        }
+      ],
+      "correctAnswer": {
+        "a": true,
+        "b": true,
+        "c": false,
+        "d": false
+      },
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 1,
+      "sourcePage": "78 (PDF 9L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE03-P2-C04",
+      "originalNumber": 4,
+      "sectionId": "P2",
+      "type": "true_false",
+      "content": "Thời tiết ảnh hưởng đến năng suất và sản lượng khi nuôi trồng thuỷ sản. Tại Việt Nam, mùa mưa bão đã ảnh hưởng lớn đến các hoạt động nuôi trồng thuỷ sản, đặc biệt là thuỷ sản nuôi nước lợ và nuôi biển. Đối với nuôi ngao ở bãi triều, các khuyến cáo được đưa ra giúp giảm thiểu thiệt hại cho người nuôi:",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Mùa mưa bão thường có sóng lớn từ biển đánh vào bãi triều làm nước bị mặn hoá, do đó cần thu tỉa san thưa để giảm mật độ nuôi, giảm thiệt hại."
+        },
+        {
+          "id": "b",
+          "text": "Những tháng 7, 8, 9 thường có mưa bão, do đó cần chủ động mùa vụ thả giống và kích cỡ thả phù hợp, có thể thu hoạch trước mùa mưa bão."
+        },
+        {
+          "id": "c",
+          "text": "Cần đề phòng hiện tượng ngọt hoá của nước nuôi khi mùa mưa bão xảy ra, do đó những bãi ngao vừa đạt cỡ thương phẩm cần thu hoạch ngay để tránh tổn thất."
+        },
+        {
+          "id": "d",
+          "text": "Không nên thả giống và nuôi ngao ở bãi triều mùa mưa bão."
+        }
+      ],
+      "correctAnswer": {
+        "a": false,
+        "b": true,
+        "c": true,
+        "d": false
+      },
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 1,
+      "sourcePage": "78 (PDF 9L)",
+      "verificationStatus": "verified"
+    }
+  ],
+  "scoringRules": {
+    "roundingDecimals": 2,
+    "trueFalseMethod": "progressive",
+    "progressivePoints": [
+      0,
+      0.1,
+      0.25,
+      0.5,
+      1
+    ],
+    "linearPointPerStatement": 0.25,
+    "multipleChoiceDefaultScore": 0.25
+  }
+}

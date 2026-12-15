@@ -1,0 +1,948 @@
+{
+  "schemaVersion": 1,
+  "examId": "CN-NN-DE02",
+  "originalExamCode": "DE-02",
+  "title": "Đề ôn luyện số 2",
+  "subtitle": "Phần Hai – Đề ôn luyện",
+  "subject": "Công nghệ Nông nghiệp (Lâm nghiệp – Thủy sản)",
+  "category": "Đề ôn luyện",
+  "sourceFile": "DETHICNLNTS12_2025.pdf",
+  "sourceBookPages": "68–73",
+  "sourcePdfPages": "4L–6R",
+  "answerSourcePages": "113–114 (PDF 26R–27L)",
+  "durationMinutes": 50,
+  "durationNote": "Áp dụng 50 phút theo chuẩn Kỳ thi Tốt nghiệp THPT 2025 môn Công nghệ (tài liệu gốc không in số phút trên đầu đề).",
+  "totalScore": 10,
+  "answerKeyStatus": "complete",
+  "hasOfficialExplanation": false,
+  "version": 1,
+  "sections": [
+    {
+      "sectionId": "P1",
+      "title": "Phần I. Trắc nghiệm nhiều phương án lựa chọn",
+      "instruction": "Mỗi câu chọn một phương án đúng.",
+      "questionType": "multiple_choice",
+      "scorePerQuestion": 0.25,
+      "maxScore": 6
+    },
+    {
+      "sectionId": "P2",
+      "title": "Phần II. Trắc nghiệm Đúng/Sai",
+      "instruction": "Trong mỗi ý a), b), c), d) ở mỗi câu, chọn đúng hoặc sai.",
+      "questionType": "true_false",
+      "scoringMethod": "progressive",
+      "progressivePoints": [
+        0,
+        0.1,
+        0.25,
+        0.5,
+        1
+      ],
+      "maxScore": 4
+    }
+  ],
+  "questions": [
+    {
+      "questionId": "CN-NN-DE02-P1-C01",
+      "originalNumber": 1,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Loại phân bón nào có tác dụng cải tạo đất?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phân hữu cơ và phân vi sinh."
+        },
+        {
+          "id": "B",
+          "text": "Phân hữu cơ và phân hoá học."
+        },
+        {
+          "id": "C",
+          "text": "Phân hoá học và phân vi sinh."
+        },
+        {
+          "id": "D",
+          "text": "Phân hữu cơ, phân vi sinh, phân hoá học."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "68 (PDF 4L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE02-P1-C02",
+      "originalNumber": 2,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Trong trồng trọt, đâu là yếu tố quan trọng nhất quyết định năng suất, chất lượng sản phẩm trồng trọt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đất trồng."
+        },
+        {
+          "id": "B",
+          "text": "Nhiệt độ."
+        },
+        {
+          "id": "C",
+          "text": "Giống."
+        },
+        {
+          "id": "D",
+          "text": "Kĩ thuật canh tác."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "68 (PDF 4L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE02-P1-C03",
+      "originalNumber": 3,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Chính phủ Việt Nam đã có chiến lược phát triển mạnh ngành Chăn nuôi đến năm 2030, tầm nhìn đến năm 2045 với những nội dung cụ thể dưới đây:\n(1) Phát triển công nghệ sản xuất giống vật nuôi, chế biến thức ăn chăn nuôi.\n(2) Đào tạo nguồn lao động chất lượng cao cung cấp cho ngành Chăn nuôi.\n(3) Xây dựng hệ thống trang trại công nghệ khép kín tận dụng chất thải.\n(4) Đảm bảo đối xử nhân đạo với vật nuôi.\nCó bao nhiêu nội dung trên thuộc chiến lược phát triển mạnh ngành chăn nuôi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1."
+        },
+        {
+          "id": "B",
+          "text": "2."
+        },
+        {
+          "id": "C",
+          "text": "3."
+        },
+        {
+          "id": "D",
+          "text": "4."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "68–69 (PDF 4L–4R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE02-P1-C04",
+      "originalNumber": 4,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Vật nuôi nào sau đây thuộc nhóm gia súc?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vịt."
+        },
+        {
+          "id": "B",
+          "text": "Ba ba."
+        },
+        {
+          "id": "C",
+          "text": "Bò."
+        },
+        {
+          "id": "D",
+          "text": "Ngỗng."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "69 (PDF 4R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE02-P1-C05",
+      "originalNumber": 5,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Môi trường nuôi thuỷ sản nào sau đây thuộc môi trường nước mặn?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sông."
+        },
+        {
+          "id": "B",
+          "text": "Suối."
+        },
+        {
+          "id": "C",
+          "text": "Đầm."
+        },
+        {
+          "id": "D",
+          "text": "Bãi triều."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "69 (PDF 4R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE02-P1-C06",
+      "originalNumber": 6,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Nước nuôi thuỷ sản có độ trong thấp ảnh hưởng như thế nào đến môi trường nuôi thuỷ sản?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tăng khả năng quang hợp của sinh vật phù du."
+        },
+        {
+          "id": "B",
+          "text": "Giảm hàm lượng oxygen trong ao."
+        },
+        {
+          "id": "C",
+          "text": "Thực vật thuỷ sinh kém phát triển."
+        },
+        {
+          "id": "D",
+          "text": "Giảm nhiệt độ nước."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "69 (PDF 4R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE02-P1-C07",
+      "originalNumber": 7,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Thuỷ sản có thể được phân loại thành các nhóm: nhóm cá, nhóm giáp xác, nhóm rong, tảo, nhóm bò sát và lưỡng cư. Tiêu chí nào đã dùng để phân loại các loài động vật thuỷ sản?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nguồn gốc."
+        },
+        {
+          "id": "B",
+          "text": "Đặc điểm cấu tạo."
+        },
+        {
+          "id": "C",
+          "text": "Yếu tố môi trường."
+        },
+        {
+          "id": "D",
+          "text": "Tuổi sinh sản."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "69 (PDF 4R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE02-P1-C08",
+      "originalNumber": 8,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Một trong những vai trò của bảo vệ và phát triển rừng đầu nguồn là",
+      "options": [
+        {
+          "id": "A",
+          "text": "bảo tồn các loài động vật quý hiếm."
+        },
+        {
+          "id": "B",
+          "text": "chống cát bay, chống sự xâm nhập của nước mặn."
+        },
+        {
+          "id": "C",
+          "text": "chắn sóng, chắn gió bảo vệ dân cư ven biển."
+        },
+        {
+          "id": "D",
+          "text": "điều hoà dòng chảy, chống xói mòn rửa trôi."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "69 (PDF 4R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE02-P1-C09",
+      "originalNumber": 9,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Hoạt động nào sau đây không phải là hoạt động phát triển rừng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trồng rừng."
+        },
+        {
+          "id": "B",
+          "text": "Phòng và chữa cháy rừng."
+        },
+        {
+          "id": "C",
+          "text": "Phát triển giống cây lâm nghiệp."
+        },
+        {
+          "id": "D",
+          "text": "Trồng cấy thực vật rừng, gây nuôi phát triển động vật rừng."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "69 (PDF 4R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE02-P1-C10",
+      "originalNumber": 10,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Phát biểu nào sau đây đúng khi nói về vai trò của trồng rừng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mở rộng diện tích trồng cây ăn quả và cây đặc sản."
+        },
+        {
+          "id": "B",
+          "text": "Cung cấp nơi ở cho đồng bào dân tộc thiểu số."
+        },
+        {
+          "id": "C",
+          "text": "Cung cấp gỗ và lâm sản ngoài gỗ phục vụ nhu cầu của con người, giúp bảo vệ các diện tích rừng tự nhiên."
+        },
+        {
+          "id": "D",
+          "text": "Cung cấp nơi sinh hoạt tín ngưỡng của các dân tộc thiểu số."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "69 (PDF 4R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE02-P1-C11",
+      "originalNumber": 11,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Phát biểu nào sau đây đúng khi nói về nhiệm vụ của người dân trong công tác bảo vệ tài nguyên rừng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xây dựng và thực hiện phương án, biện pháp bảo vệ hệ sinh thái rừng."
+        },
+        {
+          "id": "B",
+          "text": "Chấp hành sự huy động nhân lực, phương tiện của cơ quan nhà nước có thẩm quyền khi xảy ra cháy rừng."
+        },
+        {
+          "id": "C",
+          "text": "Tổ chức, chỉ đạo việc phòng cháy, chữa cháy rừng."
+        },
+        {
+          "id": "D",
+          "text": "Xử phạt vi phạm hành chính trong lĩnh vực quản lí, bảo vệ rừng theo quy định của pháp luật."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "70 (PDF 5L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE02-P1-C12",
+      "originalNumber": 12,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Những phát biểu nào dưới đây đúng khi nói về nhu cầu dinh dưỡng của vật nuôi?\n(1) Nhu cầu dinh dưỡng là căn cứ quan trọng để xác định tiêu chuẩn ăn và khẩu phần ăn cho vật nuôi.\n(2) Nhu cầu dinh dưỡng của vật nuôi phụ thuộc vào loài, giống, giai đoạn phát triển và khả năng sản xuất.\n(3) Nhu cầu dinh dưỡng sản xuất là lượng chất dinh dưỡng để tăng khối lượng cơ thể và tạo ra sản phẩm.\n(4) Nhu cầu dinh dưỡng duy trì là lượng chất dinh dưỡng tối đa để vật nuôi tồn tại, duy trì thân nhiệt và các hoạt động sinh lí.",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1), (2), (3)."
+        },
+        {
+          "id": "B",
+          "text": "(1), (2), (4)."
+        },
+        {
+          "id": "C",
+          "text": "(1), (3), (4)."
+        },
+        {
+          "id": "D",
+          "text": "(2), (3), (4)."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "70 (PDF 5L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE02-P1-C13",
+      "originalNumber": 13,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Công nghệ cấy truyền phôi có ý nghĩa nào sau đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khai thác triệt để tiềm năng di truyền của những vật nuôi cái cao sản, vật nuôi quý hiếm cần bảo tồn."
+        },
+        {
+          "id": "B",
+          "text": "Tạo ra được giống vật nuôi có đặc tính di truyền tốt như năng suất cao, thích ứng tốt và dễ chăm sóc."
+        },
+        {
+          "id": "C",
+          "text": "Nhanh chóng tạo ra nguồn bố, mẹ cung cấp cho kĩ thuật lai tạo giống vật nuôi cho năng suất cao."
+        },
+        {
+          "id": "D",
+          "text": "Khai thác triệt để nguồn gene quý từ giống vật nuôi ngoại nhập với giống vật nuôi địa phương."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "70 (PDF 5L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE02-P1-C14",
+      "originalNumber": 14,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Nội dung nào sau đây không là xu hướng phát triển thuỷ sản ở Việt Nam?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phát triển thuỷ sản theo hướng bền vững."
+        },
+        {
+          "id": "B",
+          "text": "Tăng sản lượng khai thác nguồn lợi thuỷ sản mức tối đa."
+        },
+        {
+          "id": "C",
+          "text": "Sản lượng khai thác cần căn cứ theo trữ lượng để đặt hạn mức khai thác phù hợp."
+        },
+        {
+          "id": "D",
+          "text": "Áp dụng công nghệ cao để phát triển bền vững, bảo tồn tài nguyên thiên nhiên, tăng cường hiệu quả kinh tế."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "70 (PDF 5L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE02-P1-C15",
+      "originalNumber": 15,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Sản phẩm nào sau đây có nguồn gốc từ lâm nghiệp?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sữa bò."
+        },
+        {
+          "id": "B",
+          "text": "Giấy vở."
+        },
+        {
+          "id": "C",
+          "text": "Cá ngừ đại dương."
+        },
+        {
+          "id": "D",
+          "text": "Phân bón vi sinh."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "71 (PDF 5R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE02-P1-C16",
+      "originalNumber": 16,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Vì sao sự gia tăng chăn thả gia súc (trâu, bò,...) là một trong những nguyên nhân chủ yếu làm suy thoái tài nguyên rừng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sự gia tăng chăn thả gia súc dẫn đến chặt phá rừng để mở rộng diện tích làm nơi chăn thả."
+        },
+        {
+          "id": "B",
+          "text": "Sự gia tăng chăn thả gia súc dẫn đến chặt phá rừng để lấy gỗ làm chuồng nuôi."
+        },
+        {
+          "id": "C",
+          "text": "Sự gia tăng chăn thả gia súc dẫn đến ô nhiễm môi trường làm cho cây rừng bị chết."
+        },
+        {
+          "id": "D",
+          "text": "Sự gia tăng chăn thả gia súc dẫn đến gia súc cạnh tranh thức ăn với các loài động vật rừng."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "71 (PDF 5R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE02-P1-C17",
+      "originalNumber": 17,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Ở miền Bắc Việt Nam, đa số các loài cá bắt đầu mùa sinh sản vào",
+      "options": [
+        {
+          "id": "A",
+          "text": "tháng 2 đến tháng 3."
+        },
+        {
+          "id": "B",
+          "text": "cuối xuân, đầu hè (tháng 3, 4)."
+        },
+        {
+          "id": "C",
+          "text": "cuối hè, đầu thu (tháng 7,8)."
+        },
+        {
+          "id": "D",
+          "text": "cuối thu, đầu đông (tháng 10 ,11)."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "71 (PDF 5R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE02-P1-C18",
+      "originalNumber": 18,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Để chuyển đổi giới tính cho cá rô phi nhằm tăng tỉ lệ cá đực trong đàn nuôi, có thể sử dụng hormone chuyển đổi giới tính trộn vào thức ăn cho cá ở giai đoạn",
+      "options": [
+        {
+          "id": "A",
+          "text": "cá bột."
+        },
+        {
+          "id": "B",
+          "text": "cá hương."
+        },
+        {
+          "id": "C",
+          "text": "cá trưởng thành."
+        },
+        {
+          "id": "D",
+          "text": "bất cứ giai đoạn nào."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "71 (PDF 5R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE02-P1-C19",
+      "originalNumber": 19,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Nhóm thức ăn nào dưới đây có vai trò cung cấp protein cho cá?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giun quế, cỏ tươi, cá tạp."
+        },
+        {
+          "id": "B",
+          "text": "Bột cá, bột thịt, bột đậu."
+        },
+        {
+          "id": "C",
+          "text": "Lá và thân cây ngô, bột cá, bột thịt."
+        },
+        {
+          "id": "D",
+          "text": "Cỏ tươi, cá tạp, tảo, bột ngô, bột khoai."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "71 (PDF 5R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE02-P1-C20",
+      "originalNumber": 20,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Loài nào sau đây không phải là loài thuỷ sản bản địa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cá tra."
+        },
+        {
+          "id": "B",
+          "text": "Cá rô đồng."
+        },
+        {
+          "id": "C",
+          "text": "Ốc nhồi."
+        },
+        {
+          "id": "D",
+          "text": "Cá tầm."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "71 (PDF 5R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE02-P1-C21",
+      "originalNumber": 21,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Vị trí nuôi ngao Bến Tre là khu vực nào sau đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hồ chứa thuỷ điện."
+        },
+        {
+          "id": "B",
+          "text": "Ao nuôi."
+        },
+        {
+          "id": "C",
+          "text": "Bể lót bạt."
+        },
+        {
+          "id": "D",
+          "text": "Bãi triều."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "72 (PDF 6L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE02-P1-C22",
+      "originalNumber": 22,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Cá rô phi thường được cho ăn hai lần trong ngày, khoảng thời gian cho ăn nào sau đây phù hợp?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lần 1 từ 5 – 6 giờ sáng và lần 2 từ 5 – 6 giờ chiều."
+        },
+        {
+          "id": "B",
+          "text": "Lần 1 từ 8 – 9 giờ sáng và lần 2 từ 3 – 4 giờ chiều."
+        },
+        {
+          "id": "C",
+          "text": "Lần 1 từ 3 – 4 giờ sáng và lần 2 từ 3 – 4 giờ chiều."
+        },
+        {
+          "id": "D",
+          "text": "Lần 1 từ 5 – 6 giờ sáng và lần 2 từ 5 – 6 giờ chiều."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "72 (PDF 6L)",
+      "verificationStatus": "needs_review",
+      "reviewNote": "Trong sách gốc phương án A và D bị in trùng nội dung giống hệt nhau; đáp án gốc chọn A."
+    },
+    {
+      "questionId": "CN-NN-DE02-P1-C23",
+      "originalNumber": 23,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Hoạt động nào sau đây có tác dụng bảo vệ nguồn lợi thuỷ sản?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thiết lập các khu bảo tồn biển."
+        },
+        {
+          "id": "B",
+          "text": "Đánh bắt thuỷ sản bằng lưới có kích cỡ mắt nhỏ."
+        },
+        {
+          "id": "C",
+          "text": "Đánh bắt thuỷ sản bằng kích điện."
+        },
+        {
+          "id": "D",
+          "text": "Khai thác thuỷ sản quý hiếm, có nguy cơ tuyệt chủng."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "72 (PDF 6L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE02-P1-C24",
+      "originalNumber": 24,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Phát biểu nào dưới đây không đúng khi nói về tuổi thành thục sinh dục của cá?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tuổi thành thục sinh dục là tuổi nhỏ nhất trong đời (lần đầu tiên) cá có sản phẩm sinh dục thành thục (trứng và tinh trùng có khả năng thụ tinh)."
+        },
+        {
+          "id": "B",
+          "text": "Các loài khác nhau có tuổi thành thục sinh dục khác nhau."
+        },
+        {
+          "id": "C",
+          "text": "Trong cùng một loài, con đực thành thục sinh dục trước con cái."
+        },
+        {
+          "id": "D",
+          "text": "Cá được nuôi dưỡng tốt, nuôi trong vùng nước ấm có thể thành thục sớm hơn."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "72 (PDF 6L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE02-P2-C01",
+      "originalNumber": 1,
+      "sectionId": "P2",
+      "type": "true_false",
+      "content": "Khi thảo luận về những việc nên làm để hạn chế suy thoái tài nguyên rừng, nhóm học sinh đã đưa ra các ý kiến sau đây:",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Giao rừng cho các tổ chức, hộ gia đình, cá nhân theo quy định của pháp luật giúp nâng cao sự gắn bó, quyền lợi và trách nhiệm của chủ rừng."
+        },
+        {
+          "id": "b",
+          "text": "Phá rừng lấy gỗ và lâm sản ngoài gỗ phục vụ phát triển kinh tế."
+        },
+        {
+          "id": "c",
+          "text": "Xây dựng và bảo vệ các khu bảo tồn thiên nhiên."
+        },
+        {
+          "id": "d",
+          "text": "Chuyển đổi diện tích đất trồng rừng sang trồng cây công nghiệp và cây đặc sản."
+        }
+      ],
+      "correctAnswer": {
+        "a": true,
+        "b": false,
+        "c": true,
+        "d": false
+      },
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 1,
+      "sourcePage": "72 (PDF 6L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE02-P2-C02",
+      "originalNumber": 2,
+      "sectionId": "P2",
+      "type": "true_false",
+      "content": "Hiện nay, quy trình nuôi thuỷ sản theo tiêu chuẩn VietGAP được áp dụng rộng rãi ở nhiều trang trại nuôi thuỷ sản.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Nuôi thuỷ sản theo tiêu chuẩn VietGAP đảm bảo an toàn thực phẩm, giảm thiểu ô nhiễm môi trường, hướng tới phát triển bền vững."
+        },
+        {
+          "id": "b",
+          "text": "Sản phẩm có nguồn gốc rõ ràng, an toàn, tăng cơ hội được người tiêu dùng lựa chọn."
+        },
+        {
+          "id": "c",
+          "text": "Trong quy trình nuôi thuỷ sản VietGAP, không cần thu gom, xử lí chất thải vì áp dụng nhiều công nghệ cao bao gồm tuần hoàn nước, phân giải chất thải bằng chế phẩm vi sinh."
+        },
+        {
+          "id": "d",
+          "text": "Trong quy trình nuôi không sử dụng các sản phẩm phòng, trị bệnh vì các khâu đều được kiểm soát nghiêm ngặt, không có sự xâm nhập của mầm bệnh."
+        }
+      ],
+      "correctAnswer": {
+        "a": true,
+        "b": true,
+        "c": false,
+        "d": false
+      },
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 1,
+      "sourcePage": "73 (PDF 6R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE02-P2-C03",
+      "originalNumber": 3,
+      "sectionId": "P2",
+      "type": "true_false",
+      "content": "Khi đặt lồng nuôi cá rô phi, cần lưu ý:",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Lồng cá được đặt ở nơi thông thoáng, có dòng nước lưu thông nhẹ."
+        },
+        {
+          "id": "b",
+          "text": "Nước sạch không bị ô nhiễm bởi các chất thải công nghiệp, nông nghiệp, nước sinh hoạt."
+        },
+        {
+          "id": "c",
+          "text": "Đặt lồng ở nơi nước chảy xiết để nước luôn lưu thông đảm bảo không bị ô nhiễm."
+        },
+        {
+          "id": "d",
+          "text": "Đặt lồng ở đường di chuyển của tàu, thuyền để thuận tiện trong việc cung cấp con giống, thức ăn, chăm sóc, quản lí, thu hoạch và vận chuyển tiêu thụ sản phẩm."
+        }
+      ],
+      "correctAnswer": {
+        "a": true,
+        "b": true,
+        "c": false,
+        "d": false
+      },
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 1,
+      "sourcePage": "73 (PDF 6R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE02-P2-C04",
+      "originalNumber": 4,
+      "sectionId": "P2",
+      "type": "true_false",
+      "content": "Một nhóm học sinh được tham quan một cơ sở nuôi tôm thẻ chân trắng, chủ cơ sở nuôi yêu cầu các học sinh chia bốn nhóm để đề xuất cách lựa chọn tôm giống và thả giống trước khi cho các em tham gia thực hành thả giống cùng nhân viên. Các đề xuất của bốn nhóm học sinh như sau:",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Lựa chọn tôm giống khoẻ mạnh, sáng màu, đồng đều, chiều dài từ 9 đến 11 mm. Chỉ thả giống lúc chiều mát khi lượng oxygen trong ao cao nhất và nhiệt độ nước phù hợp. Chú ý cân bằng nhiệt độ giữa môi trường nước cũ và mới để tránh tôm bị sốc nhiệt."
+        },
+        {
+          "id": "b",
+          "text": "Lựa chọn tôm giống khoẻ mạnh, chiều dài từ 9 đến 15 mm. Thả giống lúc sáng sớm hoặc chiều mát. Chú ý cân bằng nhiệt độ nước giữa môi trường nước cũ trong túi và môi trường nước ao nuôi."
+        },
+        {
+          "id": "c",
+          "text": "Có thể lựa chọn tôm giống có kích cỡ không đồng đều nhưng khoẻ mạnh, màu sắc sáng bóng, kích thước từ 7 đến 11 mm. Có thể thả bất kì thời gian nào trong ngày nhưng phải chú ý cân bằng nhiệt độ giữa môi trường nước cũ và mới để tôm không bị sốc nhiệt."
+        },
+        {
+          "id": "d",
+          "text": "Lựa chọn tôm giống khoẻ mạnh, cỡ tôm tối thiểu là PL10. Trước khi thả phải thuần hoá độ mặn và pH tương đương với điều kiện của ao giai đoạn 1. Chú ý cân bằng nhiệt độ giữa môi trường nước cũ và mới để tránh tôm bị sốc nhiệt."
+        }
+      ],
+      "correctAnswer": {
+        "a": false,
+        "b": true,
+        "c": false,
+        "d": true
+      },
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 1,
+      "sourcePage": "73 (PDF 6R)",
+      "verificationStatus": "verified"
+    }
+  ],
+  "scoringRules": {
+    "roundingDecimals": 2,
+    "trueFalseMethod": "progressive",
+    "progressivePoints": [
+      0,
+      0.1,
+      0.25,
+      0.5,
+      1
+    ],
+    "linearPointPerStatement": 0.25,
+    "multipleChoiceDefaultScore": 0.25
+  }
+}

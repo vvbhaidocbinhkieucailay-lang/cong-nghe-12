@@ -1,0 +1,954 @@
+{
+  "schemaVersion": 1,
+  "examId": "CN-NN-DE04",
+  "originalExamCode": "DE-04",
+  "title": "Đề ôn luyện số 4",
+  "subtitle": "Phần Hai – Đề ôn luyện",
+  "subject": "Công nghệ Nông nghiệp (Lâm nghiệp – Thủy sản)",
+  "category": "Đề ôn luyện",
+  "sourceFile": "DETHICNLNTS12_2025.pdf",
+  "sourceBookPages": "79–84",
+  "sourcePdfPages": "9R–12L",
+  "answerSourcePages": "114 (PDF 27L)",
+  "durationMinutes": 50,
+  "durationNote": "Áp dụng 50 phút theo chuẩn Kỳ thi Tốt nghiệp THPT 2025 môn Công nghệ (tài liệu gốc không in số phút trên đầu đề).",
+  "totalScore": 10,
+  "answerKeyStatus": "complete",
+  "hasOfficialExplanation": false,
+  "version": 1,
+  "sections": [
+    {
+      "sectionId": "P1",
+      "title": "Phần I. Trắc nghiệm nhiều phương án lựa chọn",
+      "instruction": "Mỗi câu chọn một phương án đúng.",
+      "questionType": "multiple_choice",
+      "scorePerQuestion": 0.25,
+      "maxScore": 6
+    },
+    {
+      "sectionId": "P2",
+      "title": "Phần II. Trắc nghiệm Đúng/Sai",
+      "instruction": "Trong mỗi ý a), b), c), d) ở mỗi câu, chọn đúng hoặc sai.",
+      "questionType": "true_false",
+      "scoringMethod": "progressive",
+      "progressivePoints": [
+        0,
+        0.1,
+        0.25,
+        0.5,
+        1
+      ],
+      "maxScore": 4
+    }
+  ],
+  "questions": [
+    {
+      "questionId": "CN-NN-DE04-P1-C01",
+      "originalNumber": 1,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Loại giá thể trồng cây nào được tạo ra từ sự phân huỷ tàn dư thực vật?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Than bùn."
+        },
+        {
+          "id": "B",
+          "text": "Mùn cưa."
+        },
+        {
+          "id": "C",
+          "text": "Trấu hun."
+        },
+        {
+          "id": "D",
+          "text": "Viên đất nung."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "79 (PDF 9R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE04-P1-C02",
+      "originalNumber": 2,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Phân bón hoá học có đặc điểm nào sau đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chứa ít nguyên tố dinh dưỡng, tỉ lệ dinh dưỡng cao."
+        },
+        {
+          "id": "B",
+          "text": "Chứa nhiều nguyên tố dinh dưỡng, tỉ lệ dinh dưỡng thấp."
+        },
+        {
+          "id": "C",
+          "text": "Có hiệu quả chậm."
+        },
+        {
+          "id": "D",
+          "text": "Bón lâu dài làm tăng độ phì nhiêu của đất."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "79 (PDF 9R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE04-P1-C03",
+      "originalNumber": 3,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Khi tiến hành dùng máy đo pH của một loại đất, giá trị đo được là pH = 6,7. Đây là loại đất nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đất chua ít."
+        },
+        {
+          "id": "B",
+          "text": "Đất chua."
+        },
+        {
+          "id": "C",
+          "text": "Đất trung tính."
+        },
+        {
+          "id": "D",
+          "text": "Đất kiềm."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "79 (PDF 9R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE04-P1-C04",
+      "originalNumber": 4,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Tại sao đa số các loại phân hoá học đều sử dụng bón thúc, riêng phân lân lại dùng để bón lót?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phân lân khó hoà tan."
+        },
+        {
+          "id": "B",
+          "text": "Phân lân dễ hoà tan."
+        },
+        {
+          "id": "C",
+          "text": "Phân lân hiệu quả nhanh."
+        },
+        {
+          "id": "D",
+          "text": "Phân lân chứa nhiều nguyên tố dinh dưỡng."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "79 (PDF 9R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE04-P1-C05",
+      "originalNumber": 5,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Dựa vào nguồn gốc, giống vật nuôi được chia thành nhóm vật nuôi bản địa và nhóm vật nuôi ngoại nhập. Giống vật nuôi nào dưới đây thuộc nhóm vật nuôi bản địa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dê Boer."
+        },
+        {
+          "id": "B",
+          "text": "Bò Red Sindhi."
+        },
+        {
+          "id": "C",
+          "text": "Trâu LangBiang."
+        },
+        {
+          "id": "D",
+          "text": "Gà Polymouth."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "79 (PDF 9R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE04-P1-C06",
+      "originalNumber": 6,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Khi nói về chọn giống vật nuôi, phát biểu nào dưới đây đúng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chọn giống vật nuôi là quá trình lựa chọn và giữ lại những cá thể mang đặc tính tốt, phù hợp với mục đích của chăn nuôi."
+        },
+        {
+          "id": "B",
+          "text": "Chọn lọc hàng loạt là dựa vào ngoại hình, các tiêu chí về chất lượng của đàn vật nuôi để chọn những cá thể phù hợp."
+        },
+        {
+          "id": "C",
+          "text": "Chọn lọc cá thể chủ yếu căn cứ vào ngoại hình, chưa biết kiểu gene nên hiệu quả chọn lọc thường không cao và không ổn định."
+        },
+        {
+          "id": "D",
+          "text": "Chọn lọc hàng loạt được tiến hành tại các trung tâm giống nhằm cung cấp số lượng lớn giống cho chăn nuôi đại trà."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "79 (PDF 9R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE04-P1-C07",
+      "originalNumber": 7,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Phương pháp bảo quản nào dưới đây không dùng để bảo quản thức ăn chăn nuôi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bảo quản trong kho."
+        },
+        {
+          "id": "B",
+          "text": "Làm khô."
+        },
+        {
+          "id": "C",
+          "text": "Bảo quản bằng silo."
+        },
+        {
+          "id": "D",
+          "text": "Ướp muối."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "80 (PDF 10L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE04-P1-C08",
+      "originalNumber": 8,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Bảo quản thức ăn chăn nuôi là quá trình nào dưới đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xử lí, ngăn chặn hoặc làm chậm quá trình hư hỏng thức ăn trong khoảng thời gian nhất định."
+        },
+        {
+          "id": "B",
+          "text": "Sử dụng vi sinh vật có khả năng ức chế hoạt động của vi sinh vật phân giải chất hữu cơ."
+        },
+        {
+          "id": "C",
+          "text": "Sử dụng hoá chất ngăn chặn sự tiếp xúc của một số vi sinh vật với thức ăn chăn nuôi."
+        },
+        {
+          "id": "D",
+          "text": "Ngăn chặn, làm chậm quá trình phân giải chất hữu cơ của vi sinh vật bằng nước muối."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "80 (PDF 10L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE04-P1-C09",
+      "originalNumber": 9,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Để phát triển bền vững, ngành thuỷ sản cần phải áp dụng tốt những xu hướng nào dưới đây?\n(1) Tỉ lệ sản lượng nuôi và tỉ lệ sản lượng khai thác phải tương đương.\n(2) Nuôi trồng theo tiêu chuẩn VietGAP góp phần bảo vệ môi trường.\n(3) Áp dụng công nghệ cao trong nuôi trồng, khai thác, bảo vệ thuỷ sản.\n(4) Gắn tái cơ cấu ngành thuỷ sản với điều kiện phát triển thuỷ sản ở từng vùng.",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1), (2), (3)."
+        },
+        {
+          "id": "B",
+          "text": "(1), (2), (4)."
+        },
+        {
+          "id": "C",
+          "text": "(1), (3), (4)."
+        },
+        {
+          "id": "D",
+          "text": "(2), (3), (4)."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "80 (PDF 10L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE04-P1-C10",
+      "originalNumber": 10,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Trong các yếu tố ảnh hưởng đến môi trường nuôi thuỷ sản, yếu tố nào là quan trọng nhất?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tính lưu động của nước."
+        },
+        {
+          "id": "B",
+          "text": "Thời tiết."
+        },
+        {
+          "id": "C",
+          "text": "Nguồn nước."
+        },
+        {
+          "id": "D",
+          "text": "Thức ăn của thuỷ sản."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "80 (PDF 10L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE04-P1-C11",
+      "originalNumber": 11,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Khi mặt nước nổi váng, xuất hiện bọt nước li ti, màu nước thay đổi có thể rút ra nhận xét và giải pháp gì để ổn định nguồn nước nuôi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mật độ tảo trong môi trường ở mức quá thấp, cần bổ sung tảo."
+        },
+        {
+          "id": "B",
+          "text": "Nhiệt độ nước quá thấp, cần sử dụng hệ thống nâng nhiệt."
+        },
+        {
+          "id": "C",
+          "text": "Mật độ tảo trong môi trường nước ở mức cao, có thể thay một phần nước bề mặt hoặc sục khí, quạt nước."
+        },
+        {
+          "id": "D",
+          "text": "Hàm lượng oxygen hoà tan trong nước quá cao, cần quạt nước, chiếu đèn."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "80 (PDF 10L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE04-P1-C12",
+      "originalNumber": 12,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Nội dung nào sau đây không đúng khi nói về đặc trưng cơ bản của sản xuất lâm nghiệp?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đối tượng là các cơ thể sống, có chu kì sinh trưởng dài."
+        },
+        {
+          "id": "B",
+          "text": "Địa bàn rộng lớn, khó khăn về giao thông và cơ sở vật chất."
+        },
+        {
+          "id": "C",
+          "text": "Hoạt động sản xuất diễn ra quanh năm suốt chu kì sinh trưởng và phát triển của cây rừng."
+        },
+        {
+          "id": "D",
+          "text": "Ngành sản xuất đa dạng sản phẩm và có nhiều lợi ích đặc thù."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "80 (PDF 10L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE04-P1-C13",
+      "originalNumber": 13,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Hoạt động giao rừng được hiểu là",
+      "options": [
+        {
+          "id": "A",
+          "text": "nhà nước giao rừng cho các tổ chức, hộ gia đình, cá nhân và thu tiền sử dụng rừng một lần."
+        },
+        {
+          "id": "B",
+          "text": "nhà nước giao rừng cho các tổ chức, hộ gia đình, cá nhân và thu tiền sử dụng rừng hằng năm."
+        },
+        {
+          "id": "C",
+          "text": "nhà nước giao rừng cho các tổ chức, hộ gia đình, cá nhân và không thu tiền sử dụng rừng."
+        },
+        {
+          "id": "D",
+          "text": "nhà nước giao rừng cho các tổ chức, hộ gia đình, cá nhân và thu một phần lâm sản."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "81 (PDF 10R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE04-P1-C14",
+      "originalNumber": 14,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Dấu hiệu nào sau đây biểu thị cho sự phát triển của cây rừng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sự tăng trưởng đường kính thân cây."
+        },
+        {
+          "id": "B",
+          "text": "Sự tăng trưởng về chiều cao của cây."
+        },
+        {
+          "id": "C",
+          "text": "Sự ra hoa, đậu quả của cây."
+        },
+        {
+          "id": "D",
+          "text": "Sự thay đổi về thể tích của thân cây."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "81 (PDF 10R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE04-P1-C15",
+      "originalNumber": 15,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Một trong những đặc điểm của cây rừng ở giai đoạn non là",
+      "options": [
+        {
+          "id": "A",
+          "text": "chống chịu tốt với các điều kiện bất lợi của môi trường."
+        },
+        {
+          "id": "B",
+          "text": "đáp ứng tốt với các biện pháp chăm sóc như bón phân, làm cỏ, vun xới, tưới nước."
+        },
+        {
+          "id": "C",
+          "text": "khả năng chống chịu sâu, bệnh tốt."
+        },
+        {
+          "id": "D",
+          "text": "có sự xuất hiện hoa và quả."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "81 (PDF 10R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE04-P1-C16",
+      "originalNumber": 16,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Đối với rừng sản xuất, nên khai thác rừng vào giai đoạn nào sau đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giai đoạn non."
+        },
+        {
+          "id": "B",
+          "text": "Giai đoạn gần thành thục."
+        },
+        {
+          "id": "C",
+          "text": "Giai đoạn thành thục."
+        },
+        {
+          "id": "D",
+          "text": "Giai đoạn già cỗi."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "81 (PDF 10R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE04-P1-C17",
+      "originalNumber": 17,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Vì sao phương thức khai thác trắng không áp dụng ở nơi có độ dốc cao, lượng mưa nhiều?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khai thác trắng chặt toàn bộ cây rừng, sau khi khai thác, đất dễ bị xói mòn khi mưa nhiều."
+        },
+        {
+          "id": "B",
+          "text": "Địa hình độ dốc cao gây nguy hiểm cho công nhân khai thác."
+        },
+        {
+          "id": "C",
+          "text": "Thời gian phục hồi rừng sau khai thác trắng nhanh."
+        },
+        {
+          "id": "D",
+          "text": "Quá trình trồng lại rừng sau khai thác trắng gặp nhiều khó khăn."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "81 (PDF 10R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE04-P1-C18",
+      "originalNumber": 18,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Tuổi thành thục sinh dục của tôm được xác định dựa vào yếu tố nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tuổi và khối lượng cơ thể."
+        },
+        {
+          "id": "B",
+          "text": "Kích thước cơ thể."
+        },
+        {
+          "id": "C",
+          "text": "Môi trường sống của tôm."
+        },
+        {
+          "id": "D",
+          "text": "Phương thức sinh sản của tôm."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "81 (PDF 10R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE04-P1-C19",
+      "originalNumber": 19,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Cá hương được ương nuôi từ đâu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Từ trứng đã thụ tinh."
+        },
+        {
+          "id": "B",
+          "text": "Từ cá bố mẹ."
+        },
+        {
+          "id": "C",
+          "text": "Từ cá giống."
+        },
+        {
+          "id": "D",
+          "text": "Từ cá bột."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "82 (PDF 11L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE04-P1-C20",
+      "originalNumber": 20,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Màu nước nuôi phù hợp cho hầu hết các loài thuỷ sản nước ngọt là màu xanh nõn chuối. Màu xanh này có nguồn gốc từ",
+      "options": [
+        {
+          "id": "A",
+          "text": "động vật phù du."
+        },
+        {
+          "id": "B",
+          "text": "tảo lục."
+        },
+        {
+          "id": "C",
+          "text": "tảo sợi."
+        },
+        {
+          "id": "D",
+          "text": "tảo lam."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "82 (PDF 11L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE04-P1-C21",
+      "originalNumber": 21,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Phát biểu nào sau đây không đúng khi nói về sức sinh sản của cá?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sức sinh sản của cá cao do đặc tính đẻ trứng, thụ tinh ngoài."
+        },
+        {
+          "id": "B",
+          "text": "Sức sinh sản của cá khác nhau giữa các loài, điều kiện sống, tuổi và khối lượng cơ thể."
+        },
+        {
+          "id": "C",
+          "text": "Có hai tính sức sinh sản: sức sinh sản tương đối và sức sinh sản tuyệt đối."
+        },
+        {
+          "id": "D",
+          "text": "Sức sinh sản của cá thường thấp hơn các loài động vật có xương sống."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "82 (PDF 11L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE04-P1-C22",
+      "originalNumber": 22,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Bệnh thuỷ sản là",
+      "options": [
+        {
+          "id": "A",
+          "text": "trạng thái không bình thường của các loài thuỷ sản khi có nguyên nhân tác động."
+        },
+        {
+          "id": "B",
+          "text": "trạng thái chậm lớn của các loài thuỷ sản."
+        },
+        {
+          "id": "C",
+          "text": "trạng thái cơ thể của các loài thuỷ sản tổn thương khi bị tác động."
+        },
+        {
+          "id": "D",
+          "text": "tình trạng thay đổi sức ăn của các loài thuỷ sản."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "82 (PDF 11L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE04-P1-C23",
+      "originalNumber": 23,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Bãi triều nuôi ngao Bến Tre có độ mặn thích hợp là",
+      "options": [
+        {
+          "id": "A",
+          "text": "từ 1‰ đến 10‰."
+        },
+        {
+          "id": "B",
+          "text": "từ 10‰ đến 25‰."
+        },
+        {
+          "id": "C",
+          "text": "từ 15‰ đến 25‰."
+        },
+        {
+          "id": "D",
+          "text": "Từ 25‰ đến 35‰."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "82 (PDF 11L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE04-P1-C24",
+      "originalNumber": 24,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Thuỷ sản tươi sống được dùng làm thực phẩm trong gia đình thường được bảo quản lạnh trong tủ lạnh để lưu giữ. Phương pháp bảo quản lạnh có ưu điểm gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Duy trì hoạt động của enzyme trong thuỷ sản nên thuỷ sản vẫn có độ tươi ngon."
+        },
+        {
+          "id": "B",
+          "text": "Ức chế hoạt động của vi sinh vật phân huỷ; giữ được hương vị, độ tươi ngon và giá trị dinh dưỡng của thuỷ sản nếu bảo quản đúng cách."
+        },
+        {
+          "id": "C",
+          "text": "Phương pháp bảo quản thuỷ sản thời gian lâu nhất."
+        },
+        {
+          "id": "D",
+          "text": "Không ảnh hưởng đến độ giòn dai, kết cấu của thuỷ sản nếu bảo quản ở nhiệt độ 0 °C trong vòng 1 tháng."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "82 (PDF 11L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE04-P2-C01",
+      "originalNumber": 1,
+      "sectionId": "P2",
+      "type": "true_false",
+      "content": "Một khu rừng trồng keo lấy gỗ, các cây đang sinh trưởng mạnh, đa phần các cây đang ở giai đoạn hình thành tán, có nhiều hoa, quả. Các nhận định sau đúng hay sai?",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Rừng keo có tác dụng điều hoà không khí."
+        },
+        {
+          "id": "b",
+          "text": "Cây trong khu rừng nói trên đang ở giai đoạn thành thục."
+        },
+        {
+          "id": "c",
+          "text": "Nên tiến hành khai thác rừng trong giai đoạn này để thu được sản lượng và chất lượng gỗ cao nhất."
+        },
+        {
+          "id": "d",
+          "text": "Đây là giai đoạn cần chăm sóc rừng tích cực nhất."
+        }
+      ],
+      "correctAnswer": {
+        "a": true,
+        "b": false,
+        "c": false,
+        "d": false
+      },
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 1,
+      "sourcePage": "83 (PDF 11R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE04-P2-C02",
+      "originalNumber": 2,
+      "sectionId": "P2",
+      "type": "true_false",
+      "content": "Biểu đồ sau đây thể hiện diện tích rừng ở nước ta giai đoạn 2007 – 2022.",
+      "images": [
+        {
+          "src": "/exam-images/de4-p2-c2-bieu-do-rung.png",
+          "alt": "Biểu đồ diện tích rừng ở nước ta giai đoạn 2007 – 2022 (triệu ha)",
+          "caption": "Theo số liệu Tổng cục Lâm nghiệp – nay là Cục Lâm nghiệp và Kiểm lâm năm 2022"
+        }
+      ],
+      "statements": [
+        {
+          "id": "a",
+          "text": "Tổng diện tích rừng ở nước ta tăng từ 2,6 triệu ha năm 2007 lên 4,6 triệu ha năm 2022."
+        },
+        {
+          "id": "b",
+          "text": "Diện tích rừng đặc dụng gần như không thay đổi từ năm 2007 đến năm 2022."
+        },
+        {
+          "id": "c",
+          "text": "Diện tích rừng phòng hộ không thay đổi từ năm 2007 đến năm 2022."
+        },
+        {
+          "id": "d",
+          "text": "Tổng diện tích rừng năm 2022 là 4,6 triệu ha, trong đó rừng sản xuất chiếm gần 85%."
+        }
+      ],
+      "correctAnswer": {
+        "a": true,
+        "b": true,
+        "c": false,
+        "d": true
+      },
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 1,
+      "sourcePage": "83 (PDF 11R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE04-P2-C03",
+      "originalNumber": 3,
+      "sectionId": "P2",
+      "type": "true_false",
+      "content": "Có những nhận định sau về tác dụng của công nghệ lên men khô đậu nành làm thức ăn nuôi thuỷ sản:",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Khô đậu nành sau khi lên men loại bỏ được chất kháng protein."
+        },
+        {
+          "id": "b",
+          "text": "Khô đậu nành sau khi lên men loại bỏ được chất kháng dinh dưỡng, dễ hấp thu."
+        },
+        {
+          "id": "c",
+          "text": "Khô đậu nành sau khi lên men có thể được dùng làm thức ăn thuỷ sản thay thế bột cá vì hàm lượng dinh dưỡng cao, dễ tiêu hoá, không chứa độc tố."
+        },
+        {
+          "id": "d",
+          "text": "Mục đích của quá trình lên men khô đậu nành là bổ sung vi sinh vật có lợi cho đường ruột thuỷ sản, do đó kích thích quá trình tiêu hoá, hấp thụ chất dinh dưỡng từ khô đậu nành."
+        }
+      ],
+      "correctAnswer": {
+        "a": true,
+        "b": true,
+        "c": false,
+        "d": false
+      },
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 1,
+      "sourcePage": "83 (PDF 11R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE04-P2-C04",
+      "originalNumber": 4,
+      "sectionId": "P2",
+      "type": "true_false",
+      "content": "Khi thực hành bảo quản thuỷ sản trong gia đình bằng phương pháp phơi khô, quá trình làm khô nào sau đây đạt yêu cầu về màu sắc, mùi vị và chất lượng cá?",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Cá được rửa sạch, làm ruột, phơi càng khô càng tốt để hạn chế vi sinh vật phát triển. Đóng gói bằng bao nylon và để nơi khô ráo, không nên cất giữ trong tủ lạnh vì sẽ dễ bị ẩm."
+        },
+        {
+          "id": "b",
+          "text": "Cá để nguyên ruột, phơi thật khô để đảm bảo hạn chế sự phát triển của vi sinh vật. Đóng gói và để nơi khô ráo."
+        },
+        {
+          "id": "c",
+          "text": "Cá được rửa sạch, làm ruột, phơi khô nhưng phải giữ lại một lượng nước nhất định. Bọc sản phẩm bằng giấy báo với bên ngoài là bao nylon buộc chặt miệng. Bảo quản trong ngăn mát tủ lạnh."
+        },
+        {
+          "id": "d",
+          "text": "Cá được rửa sạch, làm ruột, phơi một nắng để cá có vị dẻo thơm. Đóng gói, bảo quản ngăn đông."
+        }
+      ],
+      "correctAnswer": {
+        "a": false,
+        "b": false,
+        "c": true,
+        "d": true
+      },
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 1,
+      "sourcePage": "84 (PDF 12L)",
+      "verificationStatus": "verified"
+    }
+  ],
+  "scoringRules": {
+    "roundingDecimals": 2,
+    "trueFalseMethod": "progressive",
+    "progressivePoints": [
+      0,
+      0.1,
+      0.25,
+      0.5,
+      1
+    ],
+    "linearPointPerStatement": 0.25,
+    "multipleChoiceDefaultScore": 0.25
+  }
+}

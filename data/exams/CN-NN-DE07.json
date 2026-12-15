@@ -1,0 +1,948 @@
+{
+  "schemaVersion": 1,
+  "examId": "CN-NN-DE07",
+  "originalExamCode": "DE-07",
+  "title": "Đề ôn luyện số 7",
+  "subtitle": "Phần Hai – Đề ôn luyện",
+  "subject": "Công nghệ Nông nghiệp (Lâm nghiệp – Thủy sản)",
+  "category": "Đề ôn luyện",
+  "sourceFile": "DETHICNLNTS12_2025.pdf",
+  "sourceBookPages": "95–100",
+  "sourcePdfPages": "17R–20L",
+  "answerSourcePages": "115–116 (PDF 27R–28L)",
+  "durationMinutes": 50,
+  "durationNote": "Áp dụng 50 phút theo chuẩn Kỳ thi Tốt nghiệp THPT 2025 môn Công nghệ (tài liệu gốc không in số phút trên đầu đề).",
+  "totalScore": 10,
+  "answerKeyStatus": "complete",
+  "hasOfficialExplanation": false,
+  "version": 1,
+  "sections": [
+    {
+      "sectionId": "P1",
+      "title": "Phần I. Trắc nghiệm nhiều phương án lựa chọn",
+      "instruction": "Mỗi câu chọn một phương án đúng.",
+      "questionType": "multiple_choice",
+      "scorePerQuestion": 0.25,
+      "maxScore": 6
+    },
+    {
+      "sectionId": "P2",
+      "title": "Phần II. Trắc nghiệm Đúng/Sai",
+      "instruction": "Trong mỗi ý a), b), c), d) ở mỗi câu, chọn đúng hoặc sai.",
+      "questionType": "true_false",
+      "scoringMethod": "progressive",
+      "progressivePoints": [
+        0,
+        0.1,
+        0.25,
+        0.5,
+        1
+      ],
+      "maxScore": 4
+    }
+  ],
+  "questions": [
+    {
+      "questionId": "CN-NN-DE07-P1-C01",
+      "originalNumber": 1,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Sâu, bệnh gây tác hại như thế nào đến cây trồng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cây bị thủng lá."
+        },
+        {
+          "id": "B",
+          "text": "Cây bị gãy cành."
+        },
+        {
+          "id": "C",
+          "text": "Cây bị rụng hoa, rụng quả."
+        },
+        {
+          "id": "D",
+          "text": "Cây bị giảm năng suất và chất lượng sản phẩm."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "95 (PDF 17R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE07-P1-C02",
+      "originalNumber": 2,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Để tăng hàm lượng dinh dưỡng trong thức ăn, tăng tỉ lệ tiêu hoá, người chăn nuôi thường xử lí rơm, rạ trước khi cho vật nuôi ăn bằng phương pháp nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ủ chua."
+        },
+        {
+          "id": "B",
+          "text": "Phơi khô."
+        },
+        {
+          "id": "C",
+          "text": "Nấu cám."
+        },
+        {
+          "id": "D",
+          "text": "Cho ăn tươi trực tiếp không cần xử lí."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "95 (PDF 17R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE07-P1-C03",
+      "originalNumber": 3,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Đâu là nhóm sinh vật có ích trong trồng trọt (thiên địch)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rầy nâu, sâu keo mùa thu."
+        },
+        {
+          "id": "B",
+          "text": "Ong kí sinh, nhện bắt mồi, nấm bột kí sinh ở sâu khoang."
+        },
+        {
+          "id": "C",
+          "text": "Ruồi đục quả, châu chấu."
+        },
+        {
+          "id": "D",
+          "text": "Sâu cuốn lá, bọ hung."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "95 (PDF 17R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE07-P1-C04",
+      "originalNumber": 4,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Biện pháp phòng trừ sâu, bệnh hại cây trồng nào có tác dụng bảo vệ môi trường, bảo vệ hệ sinh thái và sức khoẻ con người?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biện pháp quản lí dịch hại tổng hợp (IPM) và biện pháp cơ giới, hoá học."
+        },
+        {
+          "id": "B",
+          "text": "Biện pháp sinh học và biện pháp hoá học."
+        },
+        {
+          "id": "C",
+          "text": "Biện pháp quản lí dịch hại tổng hợp (IPM) và biện pháp sinh học."
+        },
+        {
+          "id": "D",
+          "text": "Biện pháp hoá học và biện pháp canh tác."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "96 (PDF 18L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE07-P1-C05",
+      "originalNumber": 5,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Phương thức chăn nuôi công nghiệp có đặc điểm nào dưới đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chăn nuôi với mật độ cao, số lượng vật nuôi lớn, theo một quy trình khép kín."
+        },
+        {
+          "id": "B",
+          "text": "Tận dụng nguồn phụ phẩm công nghiệp, kinh phí đầu tư chăn nuôi thấp."
+        },
+        {
+          "id": "C",
+          "text": "Vật nuôi được cung cấp đủ thức ăn và được tự do vận động, chạy nhảy."
+        },
+        {
+          "id": "D",
+          "text": "Vật nuôi được nuôi nhốt kết hợp chăn thả và cung cấp thức ăn đầy đủ."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "96 (PDF 18L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE07-P1-C06",
+      "originalNumber": 6,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Nhóm thức ăn chăn nuôi nào sau đây giàu năng lượng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bột vỏ tôm, bột cá, vỏ cua."
+        },
+        {
+          "id": "B",
+          "text": "Bột xương, giun quế, cá."
+        },
+        {
+          "id": "C",
+          "text": "Hạt ngũ cốc, sản phẩm từ ngũ cốc."
+        },
+        {
+          "id": "D",
+          "text": "Bột thịt, lá cây, cỏ."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "96 (PDF 18L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE07-P1-C07",
+      "originalNumber": 7,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Khi nói về yêu cầu chuồng trại trong chăn nuôi, phát biểu nào dưới đây không đúng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chuồng nuôi nên xây dựng ở nơi yên tĩnh, xa khu dân cư, xa đường giao thông."
+        },
+        {
+          "id": "B",
+          "text": "Hướng chuồng nuôi được chọn tuỳ thuộc loài vật nuôi."
+        },
+        {
+          "id": "C",
+          "text": "Nền chuồng khô ráo, có độ dốc vừa phải, nên xây cao hơn mặt đất xung quanh."
+        },
+        {
+          "id": "D",
+          "text": "Chuồng nuôi cần thiết kế thuận tiện cho việc chăm sóc, nuôi dưỡng, xử lí chất thải."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "96 (PDF 18L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE07-P1-C08",
+      "originalNumber": 8,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Mô hình chăn nuôi nào sau đây không phải là mô hình chăn nuôi công nghệ cao?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mô hình chăn nuôi gà đẻ thu trứng tự động."
+        },
+        {
+          "id": "B",
+          "text": "Mô hình chuồng hở trong chăn nuôi bò."
+        },
+        {
+          "id": "C",
+          "text": "Mô hình chăn nuôi lợn gắn chip."
+        },
+        {
+          "id": "D",
+          "text": "Mô hình sử dụng robot trong chăn nuôi bò."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "96 (PDF 18L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE07-P1-C09",
+      "originalNumber": 9,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Khi nói về phương thức nuôi trồng thuỷ sản bán thâm canh, những phát biểu nào dưới đây đúng?\n(1) Kiểm soát được một phần quá trình tăng trưởng và sản lượng của loài thuỷ sản.\n(2) Dễ dàng vận hành, quản lí, phù hợp với điều kiện kinh tế của người nuôi.\n(3) Thức ăn cho các loài thuỷ sản hoàn toàn từ tự nhiên.\n(4) Vốn đầu tư lớn, năng suất và hiệu quả kinh tế cao.",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1), (2), (3)."
+        },
+        {
+          "id": "B",
+          "text": "(1), (2), (4)."
+        },
+        {
+          "id": "C",
+          "text": "(1), (2)."
+        },
+        {
+          "id": "D",
+          "text": "(3), (4)."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "96–97 (PDF 18L–18R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE07-P1-C10",
+      "originalNumber": 10,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "So với phương thức trồng rừng bằng gieo hạt, trồng rừng bằng cây con có ưu điểm nào sau đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bộ rễ phát triển tự nhiên hơn."
+        },
+        {
+          "id": "B",
+          "text": "Tỉ lệ sống cao hơn."
+        },
+        {
+          "id": "C",
+          "text": "Dễ thực hiện hơn."
+        },
+        {
+          "id": "D",
+          "text": "Chi phí mua giống và vận chuyển thấp hơn."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "97 (PDF 18R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE07-P1-C11",
+      "originalNumber": 11,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Hoạt động nào sau đây có tác dụng nâng cao độ phì nhiêu của đất?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Làm cỏ, vun xới."
+        },
+        {
+          "id": "B",
+          "text": "Tỉa cành, tỉa thưa."
+        },
+        {
+          "id": "C",
+          "text": "Bón phân vi sinh."
+        },
+        {
+          "id": "D",
+          "text": "Làm cỏ, tưới nước."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "97 (PDF 18R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE07-P1-C12",
+      "originalNumber": 12,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Vì sao trồng cây xanh ở khu vực đô thị và nông thôn lại có tác dụng bảo vệ tài nguyên rừng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tạo ra nguồn gỗ cung cấp cho nhu cầu của con người, nhờ đó giảm nhu cầu khai thác gỗ từ rừng."
+        },
+        {
+          "id": "B",
+          "text": "Chống xói mòn."
+        },
+        {
+          "id": "C",
+          "text": "Tạo lá chắn bảo vệ tài nguyên rừng."
+        },
+        {
+          "id": "D",
+          "text": "Tạo môi trường không khí trong lành."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "97 (PDF 18R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE07-P1-C13",
+      "originalNumber": 13,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Phát biểu nào sau đây đúng khi nói về phương thức khai thác chọn?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ưu tiên khai thác những cây già cỗi, cây bị sâu, bệnh."
+        },
+        {
+          "id": "B",
+          "text": "Không hạn chế thời gian, số lần khai thác."
+        },
+        {
+          "id": "C",
+          "text": "Thực hiện trước khi tiến hành khai thác trắng."
+        },
+        {
+          "id": "D",
+          "text": "Khai thác toàn bộ cây rừng trong một lần khai thác."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "97 (PDF 18R)",
+      "verificationStatus": "needs_review",
+      "reviewNote": "Đáp án gốc trong sách in là B, nhưng về chuyên môn Lâm nghiệp 12 thì phương án A ('Ưu tiên khai thác những cây già cỗi, cây bị sâu, bệnh') mới là đặc điểm đúng của khai thác chọn (khai thác chọn có hạn chế thời gian/luân kỳ). Giữ nguyên đáp án gốc B để đối chiếu."
+    },
+    {
+      "questionId": "CN-NN-DE07-P1-C14",
+      "originalNumber": 14,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Một trong những ý nghĩa của việc xây dựng các khu bảo tồn thiên nhiên là",
+      "options": [
+        {
+          "id": "A",
+          "text": "thu hẹp diện tích rừng, thuận lợi cho việc quản lí."
+        },
+        {
+          "id": "B",
+          "text": "mở rộng diện tích trồng rừng."
+        },
+        {
+          "id": "C",
+          "text": "bảo vệ tính nguyên vẹn của hệ sinh thái, bảo tồn đa dạng sinh học."
+        },
+        {
+          "id": "D",
+          "text": "giúp người dân nâng cao ý thức bảo vệ rừng."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "97 (PDF 18R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE07-P1-C15",
+      "originalNumber": 15,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Căn cứ vào vai trò, thức ăn thuỷ sản được phân loại thành các nhóm nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thức ăn nhân tạo, chất bổ sung, thức ăn xanh và nguyên liệu."
+        },
+        {
+          "id": "B",
+          "text": "Thức ăn hỗn hợp, chất bổ sung, thức ăn tươi sống và nguyên liệu."
+        },
+        {
+          "id": "C",
+          "text": "Thức ăn hữu cơ, thức ăn vô cơ, thức ăn xanh."
+        },
+        {
+          "id": "D",
+          "text": "Thức ăn nhân tạo, thức ăn công nghiệp, thức ăn xanh, nguyên liệu."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "98 (PDF 19L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE07-P1-C16",
+      "originalNumber": 16,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Thức ăn hỗn hợp cho cá ba sa thường ở dạng",
+      "options": [
+        {
+          "id": "A",
+          "text": "viên nổi."
+        },
+        {
+          "id": "B",
+          "text": "viên chìm."
+        },
+        {
+          "id": "C",
+          "text": "bột nổi."
+        },
+        {
+          "id": "D",
+          "text": "bột chìm."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "98 (PDF 19L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE07-P1-C17",
+      "originalNumber": 17,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Để bảo quản thức ăn thuỷ sản tươi sống, phương pháp bảo quản nào sau đây phù hợp?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đóng gói cẩn thận, tránh ánh nắng trực tiếp."
+        },
+        {
+          "id": "B",
+          "text": "Bọc kín bằng túi nylon, bảo quản trên kệ cách sàn từ 10 cm đến 15 cm."
+        },
+        {
+          "id": "C",
+          "text": "Bảo quản nơi khô, mát, thông thoáng."
+        },
+        {
+          "id": "D",
+          "text": "Bảo quản trong điều kiện nhiệt độ thấp (kho lạnh, tủ lạnh,...)."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "98 (PDF 19L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE07-P1-C18",
+      "originalNumber": 18,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Nhận định nào dưới đây không đúng khi nói về tác dụng của công nghệ lên men khô đậu nành làm thức ăn nuôi thuỷ sản?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Loại bỏ chất kháng protein."
+        },
+        {
+          "id": "B",
+          "text": "Loại bỏ chất kháng dinh dưỡng."
+        },
+        {
+          "id": "C",
+          "text": "Vật nuôi dễ hấp thụ dinh dưỡng từ khô đậu nành sau lên men."
+        },
+        {
+          "id": "D",
+          "text": "Trong quá trình lên men giữ nguyên các chất có trong khô đậu nành."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "98 (PDF 19L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE07-P1-C19",
+      "originalNumber": 19,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Phát biểu nào sau đây không đúng về vai trò của công tác bảo vệ nguồn lợi thuỷ sản?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bảo vệ các loài thuỷ sản và môi trường sống của các loài thuỷ sản."
+        },
+        {
+          "id": "B",
+          "text": "Bảo vệ tất cả các ngành nghề khai thác thuỷ sản."
+        },
+        {
+          "id": "C",
+          "text": "Bảo vệ khu vực tập trung sinh sản, khu vực thuỷ sản còn non tập trung sinh sống."
+        },
+        {
+          "id": "D",
+          "text": "Bảo vệ đường di cư của loài thuỷ sản."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "98 (PDF 19L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE07-P1-C20",
+      "originalNumber": 20,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Phát biểu nào đúng khi nói về bệnh đốm trắng trên tôm?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tác nhân gây bệnh có thể là virus hoặc vi khuẩn."
+        },
+        {
+          "id": "B",
+          "text": "Bệnh lây lan rất nhanh và tỉ lệ chết có thể lên đến 100%."
+        },
+        {
+          "id": "C",
+          "text": "Bệnh thường ít gây chết, chủ yếu tôm bị bệnh thường ăn ít và chậm lớn."
+        },
+        {
+          "id": "D",
+          "text": "Bệnh có thể điều trị được bằng thuốc kháng sinh nếu phát hiện sớm."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "98 (PDF 19L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE07-P1-C21",
+      "originalNumber": 21,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Hiện nay trong nuôi trồng thuỷ sản ứng dụng rộng rãi công nghệ sinh học để chẩn đoán sớm bệnh thuỷ sản nhờ tính ưu việt nào sau đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Độ chính xác cao, cho kết quả nhanh và có thể thực hiện tại nơi nuôi."
+        },
+        {
+          "id": "B",
+          "text": "Nâng cao hiệu quả phòng, trị bệnh."
+        },
+        {
+          "id": "C",
+          "text": "Ngăn ngừa tác nhân gây bệnh phát tán ra môi trường."
+        },
+        {
+          "id": "D",
+          "text": "Chi phí thấp, an toàn khi sử dụng."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "99 (PDF 19R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE07-P1-C22",
+      "originalNumber": 22,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Đâu không phải là vai trò của quản lí môi trường nuôi thuỷ sản?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giảm chi phí xử lí ô nhiễm môi trường trong nuôi thuỷ sản."
+        },
+        {
+          "id": "B",
+          "text": "Giảm chi phí con giống, thức ăn và thuốc phòng, trị bệnh."
+        },
+        {
+          "id": "C",
+          "text": "Ngăn ngừa phát sinh ô nhiễm môi trường trên diện rộng."
+        },
+        {
+          "id": "D",
+          "text": "Hạn chế tác động xấu đến sức khoẻ con người."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "99 (PDF 19R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE07-P1-C23",
+      "originalNumber": 23,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Chất thải trong môi trường nuôi thuỷ sản có nguồn gốc chính từ",
+      "options": [
+        {
+          "id": "A",
+          "text": "chế phẩm vi sinh được bổ sung."
+        },
+        {
+          "id": "B",
+          "text": "thuốc phòng và trị bệnh thuỷ sản."
+        },
+        {
+          "id": "C",
+          "text": "chất tăng cường sức đề kháng cho thuỷ sản."
+        },
+        {
+          "id": "D",
+          "text": "thức ăn và chất thải của thuỷ sản."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "99 (PDF 19R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE07-P1-C24",
+      "originalNumber": 24,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Một nhóm học sinh được yêu cầu tìm hiểu và đề xuất các giải pháp phòng và trị bệnh thuỷ sản. Nhận định nào dưới đây không đúng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Định kì xử lí nước ao nuôi thuỷ sản bằng chế phẩm vi sinh để tiêu diệt mầm bệnh và tạo môi trường thuận lợi cho thuỷ sản sinh trưởng, phát triển."
+        },
+        {
+          "id": "B",
+          "text": "Nước sau khi nuôi thuỷ sản cần được xử lí mầm bệnh và chất gây ô nhiễm trước khi xả ra môi trường để hạn chế lây lan nguồn bệnh và bảo vệ môi trường."
+        },
+        {
+          "id": "C",
+          "text": "Ưu tiên áp dụng các công nghệ tiên tiến trong nuôi trồng thuỷ sản để nâng cao hiệu quả kinh tế và hạn chế ô nhiễm môi trường."
+        },
+        {
+          "id": "D",
+          "text": "Sử dụng vaccine, đặc biệt là vaccine DNA là biện pháp trị bệnh hiệu quả nhất hiện nay."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "99 (PDF 19R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE07-P2-C01",
+      "originalNumber": 1,
+      "sectionId": "P2",
+      "type": "true_false",
+      "content": "“Trong giai đoạn từ 2011 – 2020, diện tích rừng nước ta bị thiệt hại do cháy rừng và khai thác trái phép là khoảng 22 800 ha. Năm 2021, diện tích rừng bị thiệt hại khoảng 1 229 ha và năm 2022 khoảng 1 080,5 ha.” (Theo số liệu thống kê của Bộ Nông nghiệp và Môi trường)",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Ngoài cháy rừng và khai thác trái phép, phá rừng trồng cây công nghiệp cũng làm suy thoái tài nguyên rừng."
+        },
+        {
+          "id": "b",
+          "text": "Diện tích rừng bị thiệt hại ở nước ta trong những năm gần đây ngày một giảm."
+        },
+        {
+          "id": "c",
+          "text": "Trong giai đoạn 2011 đến 2022, trung bình mỗi năm nước ta bị thiệt hại khoảng 2 092 ha rừng do cháy rừng và khai thác trái phép."
+        },
+        {
+          "id": "d",
+          "text": "Diện tích rừng bị thiệt hại do cháy rừng và khai thác trái phép đã giảm nên công tác quản lí, bảo vệ và phát triển rừng có thể được nới lỏng."
+        }
+      ],
+      "correctAnswer": {
+        "a": true,
+        "b": true,
+        "c": true,
+        "d": false
+      },
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 1,
+      "sourcePage": "99–100 (PDF 19R–20L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE07-P2-C02",
+      "originalNumber": 2,
+      "sectionId": "P2",
+      "type": "true_false",
+      "content": "Bệnh hoại tử thần kinh là một trong những bệnh cấp tính nguy hiểm trên nhiều loài cá biển quan trọng.",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Tác nhân gây bệnh là Betanodavirus gây ra, virus kí sinh trong tế bào thần kinh trong não và võng mạc mắt của cá."
+        },
+        {
+          "id": "b",
+          "text": "Bệnh xảy ra ở các loài thuỷ sản nuôi như cá trắm, cá song, cá rô phi."
+        },
+        {
+          "id": "c",
+          "text": "Cá nhiễm bệnh có dấu hiệu kém ăn hoặc bỏ ăn, bơi lờ đờ, da tối màu, bơi hỗn loạn; khi bệnh chuyển nặng, cá bơi hỗn loạn không định hướng, giải phẫu thấy não xuất huyết."
+        },
+        {
+          "id": "d",
+          "text": "Có thể điều trị bệnh cho cá bằng cách sử dụng kháng sinh kết hợp bổ sung vitamin C và các chế phẩm tăng cường sức đề kháng."
+        }
+      ],
+      "correctAnswer": {
+        "a": true,
+        "b": false,
+        "c": true,
+        "d": false
+      },
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 1,
+      "sourcePage": "100 (PDF 20L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE07-P2-C03",
+      "originalNumber": 3,
+      "sectionId": "P2",
+      "type": "true_false",
+      "content": "Bệnh thuỷ sản gây ra các tổn hại cho thuỷ sản, gây tổn thất cho người nuôi và ô nhiễm môi trường. Khi nói về biện pháp phòng, trị bệnh thuỷ sản có các nhận định sau:",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Thay nước nuôi hằng ngày để đảm bảo ổn định các yếu tố như độ pH, độ kiềm, độ mặn oxygen hoà tan,..."
+        },
+        {
+          "id": "b",
+          "text": "Thường xuyên theo dõi sức khoẻ của thuỷ sản, phát hiện bệnh sớm để có biện pháp xử lí kịp thời."
+        },
+        {
+          "id": "c",
+          "text": "Sử dụng các loại thảo dược, chế phẩm sinh học, vitamin C,... để tăng cường sức đề kháng cho thuỷ sản; kết hợp với các biện pháp xử lí môi trường ao nuôi."
+        },
+        {
+          "id": "d",
+          "text": "Thường xuyên sử dụng thuốc kháng sinh và chế phẩm sinh học để khử trùng nước vào ao nuôi."
+        }
+      ],
+      "correctAnswer": {
+        "a": false,
+        "b": true,
+        "c": true,
+        "d": false
+      },
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 1,
+      "sourcePage": "100 (PDF 20L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE07-P2-C04",
+      "originalNumber": 4,
+      "sectionId": "P2",
+      "type": "true_false",
+      "content": "Khi tập huấn phân tích các mối nguy gây mất an toàn thực phẩm về VietGAP trong nuôi trồng thuỷ sản cho các hộ nuôi, chuyên gia VietGAP đã đưa ra các phát biểu để kiểm tra lại hiểu biết của ngư dân sau khi kết thúc lớp tập huấn như sau:",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Thức ăn cho thuỷ sản có thể có aflatoxin và kháng sinh nhưng cần đủ thời gian cho các chất này không còn tồn dư trong thuỷ sản trước khi thu hoạch."
+        },
+        {
+          "id": "b",
+          "text": "Có thể sử dụng chất kích thích tăng trưởng cho thuỷ sản trong danh mục các chất cho phép."
+        },
+        {
+          "id": "c",
+          "text": "Chỉ được sử dụng thảo dược để trị bệnh thuỷ sản, không được sử dụng kháng sinh và hoá chất trong nuôi thuỷ sản theo tiêu chuẩn VietGAP."
+        },
+        {
+          "id": "d",
+          "text": "Có thể sử dụng kháng sinh, chế phẩm sinh học trong danh mục cho phép và đảm bảo thời gian không tồn dư trong thuỷ sản trước khi thu hoạch."
+        }
+      ],
+      "correctAnswer": {
+        "a": false,
+        "b": false,
+        "c": false,
+        "d": true
+      },
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 1,
+      "sourcePage": "100 (PDF 20L)",
+      "verificationStatus": "verified"
+    }
+  ],
+  "scoringRules": {
+    "roundingDecimals": 2,
+    "trueFalseMethod": "progressive",
+    "progressivePoints": [
+      0,
+      0.1,
+      0.25,
+      0.5,
+      1
+    ],
+    "linearPointPerStatement": 0.25,
+    "multipleChoiceDefaultScore": 0.25
+  }
+}

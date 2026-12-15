@@ -1,0 +1,948 @@
+{
+  "schemaVersion": 1,
+  "examId": "CN-NN-DE06",
+  "originalExamCode": "DE-06",
+  "title": "Đề ôn luyện số 6",
+  "subtitle": "Phần Hai – Đề ôn luyện",
+  "subject": "Công nghệ Nông nghiệp (Lâm nghiệp – Thủy sản)",
+  "category": "Đề ôn luyện",
+  "sourceFile": "DETHICNLNTS12_2025.pdf",
+  "sourceBookPages": "90–95",
+  "sourcePdfPages": "15L–17R",
+  "answerSourcePages": "115 (PDF 27R)",
+  "durationMinutes": 50,
+  "durationNote": "Áp dụng 50 phút theo chuẩn Kỳ thi Tốt nghiệp THPT 2025 môn Công nghệ (tài liệu gốc không in số phút trên đầu đề).",
+  "totalScore": 10,
+  "answerKeyStatus": "complete",
+  "hasOfficialExplanation": false,
+  "version": 1,
+  "sections": [
+    {
+      "sectionId": "P1",
+      "title": "Phần I. Trắc nghiệm nhiều phương án lựa chọn",
+      "instruction": "Mỗi câu chọn một phương án đúng.",
+      "questionType": "multiple_choice",
+      "scorePerQuestion": 0.25,
+      "maxScore": 6
+    },
+    {
+      "sectionId": "P2",
+      "title": "Phần II. Trắc nghiệm Đúng/Sai",
+      "instruction": "Trong mỗi ý a), b), c), d) ở mỗi câu, chọn đúng hoặc sai.",
+      "questionType": "true_false",
+      "scoringMethod": "progressive",
+      "progressivePoints": [
+        0,
+        0.1,
+        0.25,
+        0.5,
+        1
+      ],
+      "maxScore": 4
+    }
+  ],
+  "questions": [
+    {
+      "questionId": "CN-NN-DE06-P1-C01",
+      "originalNumber": 1,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Đâu không phải là phương pháp tạo giống cây trồng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tạo giống bằng phương pháp lai."
+        },
+        {
+          "id": "B",
+          "text": "Tạo giống bằng phương pháp chọn lọc hỗn hợp."
+        },
+        {
+          "id": "C",
+          "text": "Tạo giống bằng phương pháp gây đột biến."
+        },
+        {
+          "id": "D",
+          "text": "Tạo giống bằng công nghệ gene."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "90 (PDF 15L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE06-P1-C02",
+      "originalNumber": 2,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Biện pháp phòng trừ sâu, bệnh nào có tác dụng nhanh, trong thời gian ngắn, đặc biệt hiệu quả trong khi sâu, bệnh đã bùng phát?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biện pháp canh tác."
+        },
+        {
+          "id": "B",
+          "text": "Biện pháp sinh học."
+        },
+        {
+          "id": "C",
+          "text": "Biện pháp hoá học."
+        },
+        {
+          "id": "D",
+          "text": "Biện pháp cơ giới, vật lí."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "90 (PDF 15L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE06-P1-C03",
+      "originalNumber": 3,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Thành tựu ứng dụng công nghệ cao nào cho phép con người có thể trồng cây không có đất và điều kiện thời tiết khắc nghiệt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trồng cây trong nhà kính."
+        },
+        {
+          "id": "B",
+          "text": "Công nghệ tưới nhỏ giọt."
+        },
+        {
+          "id": "C",
+          "text": "Công nghệ thuỷ canh, khí canh."
+        },
+        {
+          "id": "D",
+          "text": "Cơ giới hoá trồng trọt."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "90 (PDF 15L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE06-P1-C04",
+      "originalNumber": 4,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Nguyên nhân gây bệnh đạo ôn trên cây lúa là",
+      "options": [
+        {
+          "id": "A",
+          "text": "nấm Pirycularia oryzae."
+        },
+        {
+          "id": "B",
+          "text": "sâu xanh."
+        },
+        {
+          "id": "C",
+          "text": "châu chấu"
+        },
+        {
+          "id": "D",
+          "text": "sâu cuốn lá."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "90 (PDF 15L)",
+      "verificationStatus": "verified",
+      "reviewNote": "Sách gốc in 'Pirycularia oryzae' (thay vì Pyricularia oryzae) và thiếu dấu chấm ở C; giữ nguyên bản gốc."
+    },
+    {
+      "questionId": "CN-NN-DE06-P1-C05",
+      "originalNumber": 5,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Khi nói về phương thức nuôi trồng thuỷ sản quảng canh, phát biểu nào sau đây không đúng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nguồn thức ăn và con giống có trong tự nhiên."
+        },
+        {
+          "id": "B",
+          "text": "Diện tích nuôi rộng lớn, đầu tư cơ sở vật chất lớn."
+        },
+        {
+          "id": "C",
+          "text": "Ít chịu rủi ro về dịch bệnh và ô nhiễm môi trường."
+        },
+        {
+          "id": "D",
+          "text": "Năng suất và sản lượng thấp, quản lí và vận hành khó khăn."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "90 (PDF 15L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE06-P1-C06",
+      "originalNumber": 6,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Trong phương thức chăn nuôi nào vật nuôi được thả tự do đi lại, kiếm ăn, tận dụng phụ phẩm nông nghiệp?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chăn thả tự do."
+        },
+        {
+          "id": "B",
+          "text": "Chăn nuôi công nghiệp."
+        },
+        {
+          "id": "C",
+          "text": "Chăn nuôi bán tự do."
+        },
+        {
+          "id": "D",
+          "text": "Chăn nuôi bán công nghiệp."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "90 (PDF 15L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE06-P1-C07",
+      "originalNumber": 7,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Chọn lọc hàng loạt có đặc điểm nào sau đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dễ tiến hành, không đòi hỏi kĩ thuật cao, không tốn kém."
+        },
+        {
+          "id": "B",
+          "text": "Hiệu quả chọn lọc cao, giống được tạo ra đồng đều, năng suất ổn định."
+        },
+        {
+          "id": "C",
+          "text": "Chọn lọc dựa vào kiểu gene quy định các tính trạng mong muốn."
+        },
+        {
+          "id": "D",
+          "text": "Được thực hiện ở các trung tâm giống, yêu cầu cơ sở vật chất hiện đại."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "91 (PDF 15R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE06-P1-C08",
+      "originalNumber": 8,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Phát biểu nào dưới đây đúng khi nói về vaccine DNA tái tổ hợp dùng trong phòng, trị bệnh cho vật nuôi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vaccine DNA tái tổ hợp chứa gene mã hoá kháng nguyên của vi sinh vật gây bệnh."
+        },
+        {
+          "id": "B",
+          "text": "Vaccine DNA tái tổ hợp được sản xuất từ virus, vi khuẩn gây bệnh đã bị suy yếu."
+        },
+        {
+          "id": "C",
+          "text": "Quy trình sản xuất vaccine DNA tái tổ hợp phức tạp, tốn kém nên không phổ biến."
+        },
+        {
+          "id": "D",
+          "text": "Độ an toàn của vaccine DNA tái tổ hợp thấp hơn so với vaccine truyền thống."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "91 (PDF 15R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE06-P1-C09",
+      "originalNumber": 9,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Để vật nuôi có thức ăn phù hợp, con người đã thực hiện các phương pháp chế biến thức ăn dưới đây:\n(1) Cắt ngắn hoặc nghiền nhỏ.\n(2) Nấu chín thức ăn.\n(3) Xử lí kiềm.\n(4) Ủ chua.\nPhương pháp chế biến nào thuộc nhóm phương pháp vật lí?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1), (2)."
+        },
+        {
+          "id": "B",
+          "text": "(1), (3)."
+        },
+        {
+          "id": "C",
+          "text": "(2), (3)."
+        },
+        {
+          "id": "D",
+          "text": "(1), (2), (3), (4)."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "91 (PDF 15R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE06-P1-C10",
+      "originalNumber": 10,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Việc làm nào sau đây không phải là biện pháp xử lí nước sau khi nuôi thuỷ sản?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bổ sung thực vật phù du, rong, tảo vào ao nuôi."
+        },
+        {
+          "id": "B",
+          "text": "Bổ sung vi sinh vật có lợi có thể phân giải chất hữu cơ và chất độc."
+        },
+        {
+          "id": "C",
+          "text": "Bổ sung hoá chất diệt tạp, diệt khuẩn."
+        },
+        {
+          "id": "D",
+          "text": "Nạo vét bùn đáy ao để bón cây trồng."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "91 (PDF 15R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE06-P1-C11",
+      "originalNumber": 11,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Phát biểu nào sau đây đúng khi nói về quản lí môi trường nuôi thuỷ sản?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trong quá trình nuôi, cần vớt hoặc sử dụng hoá chất để loại bỏ hoàn toàn tảo trong nước nuôi."
+        },
+        {
+          "id": "B",
+          "text": "Cần quản lí môi trường nước trước, trong và sau khi nuôi thuỷ sản."
+        },
+        {
+          "id": "C",
+          "text": "Sau khi nuôi thuỷ sản, chất thải được xả thẳng ra hệ thống nước ngoài môi trường, cấp lại nước để bắt đầu vụ nuôi mới."
+        },
+        {
+          "id": "D",
+          "text": "Quản lí môi trường nuôi thuỷ sản sẽ kéo theo các tác động xấu đến sức khoẻ con người."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "91 (PDF 15R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE06-P1-C12",
+      "originalNumber": 12,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Cho các hoạt động như sau:\n(1) Khai thác lâm sản trong rừng trồng.\n(2) Trồng và chăm sóc rừng.\n(3) Nghiên cứu khoa học trong các loại rừng.\n(4) Sản xuất lâm – nông – ngư nghiệp kết hợp trồng rừng phòng hộ.\n(5) Sản xuất lâm – nông – ngư nghiệp kết hợp trồng rừng sản xuất.\nCác hoạt động sử dụng rừng là:",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1), (2), (3), (5)."
+        },
+        {
+          "id": "B",
+          "text": "(2), (3), (4), (5)."
+        },
+        {
+          "id": "C",
+          "text": "(1), (2), (3), (4)."
+        },
+        {
+          "id": "D",
+          "text": "(1), (3), (4), (5)."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "92 (PDF 16L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE06-P1-C13",
+      "originalNumber": 13,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Thời vụ trồng rừng thích hợp ở nước ta có đặc điểm",
+      "options": [
+        {
+          "id": "A",
+          "text": "các miền khác nhau có thời vụ trồng rừng khác nhau, tập trung vào các tháng thời tiết mát mẻ, đủ ẩm."
+        },
+        {
+          "id": "B",
+          "text": "tập trung vào mùa mưa (từ tháng 9 đến tháng 12)."
+        },
+        {
+          "id": "C",
+          "text": "chỉ trồng trong mùa hè (từ tháng 5 đến tháng 7)."
+        },
+        {
+          "id": "D",
+          "text": "chỉ trồng trong mùa đông (từ tháng 11 đến tháng 1 năm sau)."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "92 (PDF 16L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE06-P1-C14",
+      "originalNumber": 14,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Trồng rừng bằng phương thức gieo hạt có ưu điểm nào sau đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bộ rễ cây phát triển tự nhiên."
+        },
+        {
+          "id": "B",
+          "text": "Tiết kiệm hạt giống."
+        },
+        {
+          "id": "C",
+          "text": "Giảm được công chăm sóc sau khi trồng."
+        },
+        {
+          "id": "D",
+          "text": "Vận chuyển hạt giống rất phức tạp."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "92 (PDF 16L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE06-P1-C15",
+      "originalNumber": 15,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Phát biểu nào sau đây không đúng khi nói về các công việc bảo vệ và khai thác tài nguyên rừng bền vững?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xây dựng các khu bảo tồn thiên nhiên như vườn quốc gia, khu dự trữ thiên nhiên."
+        },
+        {
+          "id": "B",
+          "text": "Áp dụng các kĩ thuật khai thác phù hợp để bảo đảm hài hoà giữa lợi ích kinh tế với lợi ích phòng hộ và bảo vệ môi trường."
+        },
+        {
+          "id": "C",
+          "text": "Kết hợp bảo vệ và phát triển rừng với khai thác hợp lí để phát huy hiệu quả tài nguyên rừng."
+        },
+        {
+          "id": "D",
+          "text": "Kết hợp chăn thả gia súc vào rừng đặc dụng giúp phát triển kinh tế."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "92 (PDF 16L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE06-P1-C16",
+      "originalNumber": 16,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Thời điểm tỉa cành cho cây rừng tốt nhất là",
+      "options": [
+        {
+          "id": "A",
+          "text": "vào đầu mùa mưa, trong những ngày có mưa nhỏ."
+        },
+        {
+          "id": "B",
+          "text": "vào đầu mùa khô, trong những ngày thời tiết khô ráo."
+        },
+        {
+          "id": "C",
+          "text": "vào giữa mùa mưa, trong những ngày có mưa nhỏ."
+        },
+        {
+          "id": "D",
+          "text": "vào cuối mùa khô, trong những ngày nắng nóng."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "92 (PDF 16L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE06-P1-C17",
+      "originalNumber": 17,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Để phục hồi rừng sau khai thác trắng cần phải tiến hành hoạt động nào sau đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bón phân cho cây rừng."
+        },
+        {
+          "id": "B",
+          "text": "Trồng rừng."
+        },
+        {
+          "id": "C",
+          "text": "Tưới nước cho cây rừng."
+        },
+        {
+          "id": "D",
+          "text": "Chăm sóc rừng."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "93 (PDF 16R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE06-P1-C18",
+      "originalNumber": 18,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Đâu là quy trình ương nuôi cá giống đúng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cá bột → Cá hương → Cá giống."
+        },
+        {
+          "id": "B",
+          "text": "Cá hương → Cá giống → Cá bột."
+        },
+        {
+          "id": "C",
+          "text": "Cá bột → Cá giống → Cá hương."
+        },
+        {
+          "id": "D",
+          "text": "Cá hương → Cá bột → Cá giống."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "93 (PDF 16R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE06-P1-C19",
+      "originalNumber": 19,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Để ức chế nấm mốc, vi khuẩn và kéo dài thời gian bảo quản thức ăn cho cá, có thể bổ sung vào thức ăn thuỷ sản",
+      "options": [
+        {
+          "id": "A",
+          "text": "enzyme và chế phẩm vi sinh."
+        },
+        {
+          "id": "B",
+          "text": "chất kháng sinh."
+        },
+        {
+          "id": "C",
+          "text": "vitamin tổng hợp."
+        },
+        {
+          "id": "D",
+          "text": "các loại vi chất."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "93 (PDF 16R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE06-P1-C20",
+      "originalNumber": 20,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Nuôi trồng thuỷ sản thâm canh có đặc điểm nào sau đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nguồn thức ăn và con giống có sẵn trong tự nhiên."
+        },
+        {
+          "id": "B",
+          "text": "Vốn đầu tư và vận hành thấp."
+        },
+        {
+          "id": "C",
+          "text": "Năng suất và hiệu quả kinh tế không cao do không sử dụng các công nghệ tiên tiến trong quản lí, vận hành."
+        },
+        {
+          "id": "D",
+          "text": "Vốn đầu tư ban đầu lớn, áp dụng nhiều công nghệ tiên tiến trong quản lí và vận hành."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "93 (PDF 16R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE06-P1-C21",
+      "originalNumber": 21,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Bệnh lồi mắt ở cá rô phi là do tác nhân nào sau đây gây ra?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vi khuẩn Edwardsiella."
+        },
+        {
+          "id": "B",
+          "text": "Nấm Branchiomycosis."
+        },
+        {
+          "id": "C",
+          "text": "Liên cầu khuẩn Streptococcus agalactiae."
+        },
+        {
+          "id": "D",
+          "text": "Vi khuẩn Vibrio."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "93 (PDF 16R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE06-P1-C22",
+      "originalNumber": 22,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Khi phát hiện nguồn nước nuôi thuỷ sản trong ao hoặc lồng nuôi không đảm bảo, việc làm nào sau đây không phù hợp?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Treo túi vôi hoặc sử dụng thuốc sát trùng nguồn nước chậm tan ở giữa lồng hoặc ao để sát trùng nguồn nước."
+        },
+        {
+          "id": "B",
+          "text": "Vớt bỏ thuỷ sản ra khỏi lồng và tiêu huỷ, thả giống đợt mới."
+        },
+        {
+          "id": "C",
+          "text": "Cho thuỷ sản nuôi ăn thức ăn có bổ sung vitamin, chất tăng cường miễn dịch, bổ sung chế phẩm vi sinh vào môi trường."
+        },
+        {
+          "id": "D",
+          "text": "Có thể cho thuỷ sản nuôi ăn thức ăn có trộn thuốc diệt nội, ngoại kí sinh trùng."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "93 (PDF 16R)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE06-P1-C23",
+      "originalNumber": 23,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Nhiều trại nuôi thuỷ sản sử dụng cây xoan, cây thuốc cá, cây thầu dầu tía, tỏi, hạt cau, chó đẻ răng cưa,... để phòng, trị bệnh cho thuỷ sản. Ưu điểm của việc sử dụng các loại thực vật này trong phòng, trị bệnh là gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phòng, trị bệnh đặc hiệu cho từng loại bệnh."
+        },
+        {
+          "id": "B",
+          "text": "An toàn cho con người và thân thiện với môi trường."
+        },
+        {
+          "id": "C",
+          "text": "Giá thành thấp và cho hiệu quả phòng, trị bệnh lâu dài."
+        },
+        {
+          "id": "D",
+          "text": "Phòng, trị bệnh rất hiệu quả, thời gian điều trị ngắn."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "94 (PDF 17L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE06-P1-C24",
+      "originalNumber": 24,
+      "sectionId": "P1",
+      "type": "multiple_choice",
+      "content": "Phát biểu nào dưới đây không đúng với kĩ thuật bảo quản lạnh tinh trùng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đây là kĩ thuật phổ biến, dễ làm."
+        },
+        {
+          "id": "B",
+          "text": "Bao gồm bảo quản ngắn hạn và dài hạn trong nitrogen lỏng."
+        },
+        {
+          "id": "C",
+          "text": "Tinh trùng sau khi được thu nhận sẽ được pha loãng với chất bảo quản."
+        },
+        {
+          "id": "D",
+          "text": "Kĩ thuật bảo quản lạnh tinh trùng giúp chủ động trong quá trình sản xuất giống nhân tạo, vận chuyển giống dễ dàng."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 0.25,
+      "sourcePage": "94 (PDF 17L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE06-P2-C01",
+      "originalNumber": 1,
+      "sectionId": "P2",
+      "type": "true_false",
+      "content": "Để góp phần bảo vệ tài nguyên rừng bền vững, cần nghiêm cấm các hành vi",
+      "statements": [
+        {
+          "id": "a",
+          "text": "chăn thả gia súc ở khu vực bảo vệ nghiêm ngặt của rừng đặc dụng, rừng mới trồng."
+        },
+        {
+          "id": "b",
+          "text": "xây dựng các khu bảo tồn thiên nhiên như vườn quốc gia, khu bảo tồn loài sinh cảnh."
+        },
+        {
+          "id": "c",
+          "text": "đốt rừng lấy đất trồng cây công nghiệp và cây ăn quả."
+        },
+        {
+          "id": "d",
+          "text": "săn bắt, nuôi nhốt, tàng trữ, vận chuyển, buôn bán động vật rừng."
+        }
+      ],
+      "correctAnswer": {
+        "a": true,
+        "b": false,
+        "c": true,
+        "d": true
+      },
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 1,
+      "sourcePage": "94 (PDF 17L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE06-P2-C02",
+      "originalNumber": 2,
+      "sectionId": "P2",
+      "type": "true_false",
+      "content": "Khi trình bày về ứng dụng công nghệ sinh học trong phòng, trị bệnh thuỷ sản, một nhóm học sinh đã đưa ra một số nhận định như sau:",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Có thể sử dụng chế phẩm vi sinh để tăng cường miễn dịch cho thuỷ sản nuôi."
+        },
+        {
+          "id": "b",
+          "text": "Có thể sử dụng thảo dược liều lượng cao để trị bệnh đốm trắng trên tôm."
+        },
+        {
+          "id": "c",
+          "text": "Chế phẩm vi sinh có hiệu quả cao trong trị bệnh nhưng ít có tác dụng trong phòng bệnh, vì vậy không nên sử dụng chế phẩm vi sinh trong phòng bệnh thuỷ sản."
+        },
+        {
+          "id": "d",
+          "text": "Trong sản xuất cá giống, để tránh lây truyền virus gây bệnh từ cá bố mẹ sang con giống cần ứng dụng kĩ thuật PCR để phát hiện sớm mầm bệnh trong cá bố, mẹ."
+        }
+      ],
+      "correctAnswer": {
+        "a": true,
+        "b": false,
+        "c": false,
+        "d": true
+      },
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 1,
+      "sourcePage": "94 (PDF 17L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE06-P2-C03",
+      "originalNumber": 3,
+      "sectionId": "P2",
+      "type": "true_false",
+      "content": "Khi trình bày về ưu và nhược điểm của ứng dụng kĩ thuật PCR trong chẩn đoán bệnh thuỷ sản, một nhóm học sinh đưa ra các nhận định:",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Kĩ thuật PCR chỉ phát hiện được tác nhân gây bệnh ở giai đoạn nhiễm nặng."
+        },
+        {
+          "id": "b",
+          "text": "Kĩ thuật PCR có độ nhạy và mức độ chính xác cao."
+        },
+        {
+          "id": "c",
+          "text": "Yêu cầu trang thiết bị hiện đại."
+        },
+        {
+          "id": "d",
+          "text": "Kĩ thuật PCR chỉ xác định được tác nhân gây bệnh là virus."
+        }
+      ],
+      "correctAnswer": {
+        "a": false,
+        "b": true,
+        "c": true,
+        "d": false
+      },
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 1,
+      "sourcePage": "94 (PDF 17L)",
+      "verificationStatus": "verified"
+    },
+    {
+      "questionId": "CN-NN-DE06-P2-C04",
+      "originalNumber": 4,
+      "sectionId": "P2",
+      "type": "true_false",
+      "content": "Chủ trại nuôi cá ba sa quan sát thấy đàn cá trong ao có các biểu hiện sau: cá giảm ăn, bơi lờ đờ trên mặt nước, không có phản ứng với tiếng động xung quanh, có hiện tượng xuất huyết trên da và các gốc vây; cá phù mắt và sưng đầu; một số cá khi giải phẫu thấy gan, thận, lách có nhiều đốm trắng như đốm mủ. Các nhận định và hướng xử lí đưa ra như sau:",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Cá bị bệnh do Baculovirus gây ra. Cần tuân thủ chặt chẽ các quy định về phòng trừ dịch bệnh trên thuỷ sản nuôi."
+        },
+        {
+          "id": "b",
+          "text": "Cá bị bệnh do vi khuẩn Pseudomonas gây ra. Tiêu huỷ cá và xả thải toàn bộ nước ao nuôi, sau đó xử lí khử trùng ao bằng vôi hoặc beta glucan để tránh lây lan mầm bệnh chuẩn bị cho đợt nuôi tiếp theo."
+        },
+        {
+          "id": "c",
+          "text": "Thu mẫu cá bệnh để giám định Edwardsiella ictaluri, nếu cá nhiễm Edwardsiella ictaluri cần khử trùng nước ao nuôi, trộn thuốc hoặc sản phẩm có tác dụng diệt khuẩn vào thức ăn cho cá ăn từ 5 đến 7 ngày kết hợp bổ sung vitamin C và các chất tăng cường sức đề kháng."
+        },
+        {
+          "id": "d",
+          "text": "Cá bị bệnh gan thận mủ. Bệnh không có biện pháp trị bệnh đặc hiệu. Tiêu huỷ toàn bộ cá chết và bệnh bằng cách chôn toàn bộ cá xa nơi nuôi và xử lí bằng vôi bột."
+        }
+      ],
+      "correctAnswer": {
+        "a": false,
+        "b": false,
+        "c": true,
+        "d": false
+      },
+      "answerSource": "official_document",
+      "explanation": null,
+      "maxScore": 1,
+      "sourcePage": "95 (PDF 17R)",
+      "verificationStatus": "verified"
+    }
+  ],
+  "scoringRules": {
+    "roundingDecimals": 2,
+    "trueFalseMethod": "progressive",
+    "progressivePoints": [
+      0,
+      0.1,
+      0.25,
+      0.5,
+      1
+    ],
+    "linearPointPerStatement": 0.25,
+    "multipleChoiceDefaultScore": 0.25
+  }
+}

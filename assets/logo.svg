@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="cn-grad" x1="8" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F2744"/>
+      <stop offset="55%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#cn-grad)"/>
+  <!-- Open book base -->
+  <path d="M13 43.5C13 41.5 14.8 40 17 40H30C31.1 40 32 40.9 32 42V50C30.2 48.8 27.6 48 24.5 48H15C13.9 48 13 47.1 13 46V43.5Z" fill="#CCFBF1" fill-opacity="0.92"/>
+  <path d="M51 43.5C51 41.5 49.2 40 47 40H34C32.9 40 32 40.9 32 42V50C33.8 48.8 36.4 48 39.5 48H49C50.1 48 51 47.1 51 46V43.5Z" fill="#99F6E4" fill-opacity="0.92"/>
+  <!-- Smart leaf + circuit -->
+  <path d="M22 36C22 21 31 13 47 13C47 27 38 36 22 36Z" fill="#10B981" fill-opacity="0.28" stroke="#5EEAD4" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M22 36L38 22" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M31 28L31 21" stroke="#5EEAD4" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="38" cy="22" r="2.8" fill="#2DD4BF" stroke="#0F2744" stroke-width="1.4"/>
+  <circle cx="31" cy="20" r="2.1" fill="#34D399" stroke="#0F2744" stroke-width="1.2"/>
+</svg>

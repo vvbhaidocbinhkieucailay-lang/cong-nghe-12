@@ -1,0 +1,333 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-15T02:49:40.299Z",
+  "sourceChecksumSha256": "8f751c5238f555f3250eb3dad86a11d19aa4dd269234e8cacb1ad6b15cffe6aa",
+  "totalExams": 9,
+  "totalQuestions": 252,
+  "exams": [
+    {
+      "examId": "CN-NN-DE01",
+      "originalExamCode": "DE-01",
+      "title": "Đề ôn luyện số 1",
+      "subtitle": "Phần Hai – Đề ôn luyện",
+      "subject": "Công nghệ Nông nghiệp (Lâm nghiệp – Thủy sản)",
+      "category": "Đề ôn luyện",
+      "sourceFile": "DETHICNLNTS12_2025.pdf",
+      "sourceBookPages": "63–68",
+      "durationMinutes": 50,
+      "totalScore": 10,
+      "questionCount": 28,
+      "sectionSummary": [
+        {
+          "sectionId": "P1",
+          "title": "Phần I. Trắc nghiệm nhiều phương án lựa chọn",
+          "questionType": "multiple_choice",
+          "count": 24,
+          "maxScore": 6
+        },
+        {
+          "sectionId": "P2",
+          "title": "Phần II. Trắc nghiệm Đúng/Sai",
+          "questionType": "true_false",
+          "count": 4,
+          "maxScore": 4
+        }
+      ],
+      "hasImages": false,
+      "hasTables": false,
+      "answerKeyStatus": "complete",
+      "hasOfficialExplanation": false,
+      "needsReviewCount": 0,
+      "version": 1,
+      "isCustomTeacherExam": false
+    },
+    {
+      "examId": "CN-NN-DE02",
+      "originalExamCode": "DE-02",
+      "title": "Đề ôn luyện số 2",
+      "subtitle": "Phần Hai – Đề ôn luyện",
+      "subject": "Công nghệ Nông nghiệp (Lâm nghiệp – Thủy sản)",
+      "category": "Đề ôn luyện",
+      "sourceFile": "DETHICNLNTS12_2025.pdf",
+      "sourceBookPages": "68–73",
+      "durationMinutes": 50,
+      "totalScore": 10,
+      "questionCount": 28,
+      "sectionSummary": [
+        {
+          "sectionId": "P1",
+          "title": "Phần I. Trắc nghiệm nhiều phương án lựa chọn",
+          "questionType": "multiple_choice",
+          "count": 24,
+          "maxScore": 6
+        },
+        {
+          "sectionId": "P2",
+          "title": "Phần II. Trắc nghiệm Đúng/Sai",
+          "questionType": "true_false",
+          "count": 4,
+          "maxScore": 4
+        }
+      ],
+      "hasImages": false,
+      "hasTables": false,
+      "answerKeyStatus": "complete",
+      "hasOfficialExplanation": false,
+      "needsReviewCount": 1,
+      "version": 1,
+      "isCustomTeacherExam": false
+    },
+    {
+      "examId": "CN-NN-DE03",
+      "originalExamCode": "DE-03",
+      "title": "Đề ôn luyện số 3",
+      "subtitle": "Phần Hai – Đề ôn luyện",
+      "subject": "Công nghệ Nông nghiệp (Lâm nghiệp – Thủy sản)",
+      "category": "Đề ôn luyện",
+      "sourceFile": "DETHICNLNTS12_2025.pdf",
+      "sourceBookPages": "74–78",
+      "durationMinutes": 50,
+      "totalScore": 10,
+      "questionCount": 28,
+      "sectionSummary": [
+        {
+          "sectionId": "P1",
+          "title": "Phần I. Trắc nghiệm nhiều phương án lựa chọn",
+          "questionType": "multiple_choice",
+          "count": 24,
+          "maxScore": 6
+        },
+        {
+          "sectionId": "P2",
+          "title": "Phần II. Trắc nghiệm Đúng/Sai",
+          "questionType": "true_false",
+          "count": 4,
+          "maxScore": 4
+        }
+      ],
+      "hasImages": true,
+      "hasTables": false,
+      "answerKeyStatus": "complete",
+      "hasOfficialExplanation": false,
+      "needsReviewCount": 0,
+      "version": 1,
+      "isCustomTeacherExam": false
+    },
+    {
+      "examId": "CN-NN-DE04",
+      "originalExamCode": "DE-04",
+      "title": "Đề ôn luyện số 4",
+      "subtitle": "Phần Hai – Đề ôn luyện",
+      "subject": "Công nghệ Nông nghiệp (Lâm nghiệp – Thủy sản)",
+      "category": "Đề ôn luyện",
+      "sourceFile": "DETHICNLNTS12_2025.pdf",
+      "sourceBookPages": "79–84",
+      "durationMinutes": 50,
+      "totalScore": 10,
+      "questionCount": 28,
+      "sectionSummary": [
+        {
+          "sectionId": "P1",
+          "title": "Phần I. Trắc nghiệm nhiều phương án lựa chọn",
+          "questionType": "multiple_choice",
+          "count": 24,
+          "maxScore": 6
+        },
+        {
+          "sectionId": "P2",
+          "title": "Phần II. Trắc nghiệm Đúng/Sai",
+          "questionType": "true_false",
+          "count": 4,
+          "maxScore": 4
+        }
+      ],
+      "hasImages": true,
+      "hasTables": false,
+      "answerKeyStatus": "complete",
+      "hasOfficialExplanation": false,
+      "needsReviewCount": 0,
+      "version": 1,
+      "isCustomTeacherExam": false
+    },
+    {
+      "examId": "CN-NN-DE05",
+      "originalExamCode": "DE-05",
+      "title": "Đề ôn luyện số 5",
+      "subtitle": "Phần Hai – Đề ôn luyện",
+      "subject": "Công nghệ Nông nghiệp (Lâm nghiệp – Thủy sản)",
+      "category": "Đề ôn luyện",
+      "sourceFile": "DETHICNLNTS12_2025.pdf",
+      "sourceBookPages": "84–89",
+      "durationMinutes": 50,
+      "totalScore": 10,
+      "questionCount": 28,
+      "sectionSummary": [
+        {
+          "sectionId": "P1",
+          "title": "Phần I. Trắc nghiệm nhiều phương án lựa chọn",
+          "questionType": "multiple_choice",
+          "count": 24,
+          "maxScore": 6
+        },
+        {
+          "sectionId": "P2",
+          "title": "Phần II. Trắc nghiệm Đúng/Sai",
+          "questionType": "true_false",
+          "count": 4,
+          "maxScore": 4
+        }
+      ],
+      "hasImages": false,
+      "hasTables": false,
+      "answerKeyStatus": "complete",
+      "hasOfficialExplanation": false,
+      "needsReviewCount": 0,
+      "version": 1,
+      "isCustomTeacherExam": false
+    },
+    {
+      "examId": "CN-NN-DE06",
+      "originalExamCode": "DE-06",
+      "title": "Đề ôn luyện số 6",
+      "subtitle": "Phần Hai – Đề ôn luyện",
+      "subject": "Công nghệ Nông nghiệp (Lâm nghiệp – Thủy sản)",
+      "category": "Đề ôn luyện",
+      "sourceFile": "DETHICNLNTS12_2025.pdf",
+      "sourceBookPages": "90–95",
+      "durationMinutes": 50,
+      "totalScore": 10,
+      "questionCount": 28,
+      "sectionSummary": [
+        {
+          "sectionId": "P1",
+          "title": "Phần I. Trắc nghiệm nhiều phương án lựa chọn",
+          "questionType": "multiple_choice",
+          "count": 24,
+          "maxScore": 6
+        },
+        {
+          "sectionId": "P2",
+          "title": "Phần II. Trắc nghiệm Đúng/Sai",
+          "questionType": "true_false",
+          "count": 4,
+          "maxScore": 4
+        }
+      ],
+      "hasImages": false,
+      "hasTables": false,
+      "answerKeyStatus": "complete",
+      "hasOfficialExplanation": false,
+      "needsReviewCount": 0,
+      "version": 1,
+      "isCustomTeacherExam": false
+    },
+    {
+      "examId": "CN-NN-DE07",
+      "originalExamCode": "DE-07",
+      "title": "Đề ôn luyện số 7",
+      "subtitle": "Phần Hai – Đề ôn luyện",
+      "subject": "Công nghệ Nông nghiệp (Lâm nghiệp – Thủy sản)",
+      "category": "Đề ôn luyện",
+      "sourceFile": "DETHICNLNTS12_2025.pdf",
+      "sourceBookPages": "95–100",
+      "durationMinutes": 50,
+      "totalScore": 10,
+      "questionCount": 28,
+      "sectionSummary": [
+        {
+          "sectionId": "P1",
+          "title": "Phần I. Trắc nghiệm nhiều phương án lựa chọn",
+          "questionType": "multiple_choice",
+          "count": 24,
+          "maxScore": 6
+        },
+        {
+          "sectionId": "P2",
+          "title": "Phần II. Trắc nghiệm Đúng/Sai",
+          "questionType": "true_false",
+          "count": 4,
+          "maxScore": 4
+        }
+      ],
+      "hasImages": false,
+      "hasTables": false,
+      "answerKeyStatus": "complete",
+      "hasOfficialExplanation": false,
+      "needsReviewCount": 1,
+      "version": 1,
+      "isCustomTeacherExam": false
+    },
+    {
+      "examId": "CN-NN-DE08",
+      "originalExamCode": "DE-08",
+      "title": "Đề ôn luyện số 8",
+      "subtitle": "Phần Hai – Đề ôn luyện",
+      "subject": "Công nghệ Nông nghiệp (Lâm nghiệp – Thủy sản)",
+      "category": "Đề ôn luyện",
+      "sourceFile": "DETHICNLNTS12_2025.pdf",
+      "sourceBookPages": "101–106",
+      "durationMinutes": 50,
+      "totalScore": 10,
+      "questionCount": 28,
+      "sectionSummary": [
+        {
+          "sectionId": "P1",
+          "title": "Phần I. Trắc nghiệm nhiều phương án lựa chọn",
+          "questionType": "multiple_choice",
+          "count": 24,
+          "maxScore": 6
+        },
+        {
+          "sectionId": "P2",
+          "title": "Phần II. Trắc nghiệm Đúng/Sai",
+          "questionType": "true_false",
+          "count": 4,
+          "maxScore": 4
+        }
+      ],
+      "hasImages": false,
+      "hasTables": false,
+      "answerKeyStatus": "complete",
+      "hasOfficialExplanation": false,
+      "needsReviewCount": 1,
+      "version": 1,
+      "isCustomTeacherExam": false
+    },
+    {
+      "examId": "CN-NN-DE09-0726",
+      "originalExamCode": "0726",
+      "title": "Đề số 9 – Đề thi Tốt nghiệp THPT năm 2025",
+      "subtitle": "Môn: Công nghệ Nông nghiệp • Mã đề: 0726",
+      "subject": "Công nghệ Nông nghiệp (Lâm nghiệp – Thủy sản)",
+      "category": "Đề thi chính thức 2025",
+      "sourceFile": "DETHICNLNTS12_2025.pdf",
+      "sourceBookPages": "106–110",
+      "durationMinutes": 50,
+      "totalScore": 10,
+      "questionCount": 28,
+      "sectionSummary": [
+        {
+          "sectionId": "P1",
+          "title": "Phần I. Trắc nghiệm nhiều phương án lựa chọn",
+          "questionType": "multiple_choice",
+          "count": 24,
+          "maxScore": 6
+        },
+        {
+          "sectionId": "P2",
+          "title": "Phần II. Trắc nghiệm Đúng/Sai",
+          "questionType": "true_false",
+          "count": 4,
+          "maxScore": 4
+        }
+      ],
+      "hasImages": false,
+      "hasTables": true,
+      "answerKeyStatus": "complete",
+      "hasOfficialExplanation": false,
+      "needsReviewCount": 0,
+      "version": 1,
+      "isCustomTeacherExam": false
+    }
+  ]
+}
